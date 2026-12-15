@@ -1,0 +1,16 @@
+{
+  "values": {
+    "before": [
+      {
+        "type": "projecte:item",
+        "id": "projectcollection:orange_matter",
+        "emc_value": 1
+      },
+      {
+        "type": "projecte:item",
+        "id": "projectcollection:orange_matter_block",
+        "emc_value": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "projectcollection:block/matter/orange_matter_block",
+  "textures": {
+    "all": "projectcollection:block/matter/orange_matter_block"
+  }
+}

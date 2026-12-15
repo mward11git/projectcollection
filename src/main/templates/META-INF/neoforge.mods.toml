@@ -38,3 +38,8 @@ config="${mod_id}.mixins.json"
     versionRange="${minecraft_version_range}"
     ordering="NONE"
     side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId = "projecte"
+    type = "required"
+    versionRange = "[PE1.0.1,)"
