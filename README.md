@@ -1,6 +1,6 @@
 # ProjectCollection
-ProjectE addon for NeoForge 1.21.1 adding EMC generation and automation
-=======
+ProjectE addon for EMC generation and automation
+
 Currently Done:
 - Matter
   - Orange, Yellow, Lime, Green, Cyan, Light Blue, Blue, Purple, Magenta, Pink, White, Gray, Celestial
