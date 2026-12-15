@@ -3,12 +3,12 @@
     "before": [
       {
         "type": "projecte:item",
-        "id": "projectcollection:orange_matter",
+        "id": "projectcollection:orang_matter",
         "emc_value": 1
       },
       {
         "type": "projecte:item",
-        "id": "projectcollection:orange_matter_block",
+        "id": "projectcollection:orang_matter",
         "emc_value": 1
       }
     ]

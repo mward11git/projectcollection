@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_magenta_matter": {
+      "conditions": {
+        "items": [
+          {
+            "items": "projectcollection:magenta_matter"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "projectcollection:magenta_matter_block"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_magenta_matter"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "projectcollection:magenta_matter_block"
+    ]
+  }
+}

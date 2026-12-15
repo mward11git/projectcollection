@@ -1,9 +1,8 @@
 package net.sfy.projectcollection;
 
-import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.CreativeModeTabs;
 import net.neoforged.neoforge.event.BuildCreativeModeTabContentsEvent;
-import net.sfy.projectcollection.Block.ModBlocks;
+import net.sfy.projectcollection.block.ModBlocks;
 import net.sfy.projectcollection.Item.ModCreativeModeTabs;
 import net.sfy.projectcollection.Item.ModItems;
 import org.slf4j.Logger;
@@ -29,9 +28,33 @@ public class ProjectCollection {
     private void addCreative(BuildCreativeModeTabContentsEvent event) {
         if(event.getTabKey() == CreativeModeTabs.INGREDIENTS) {
             event.accept(ModItems.ORANGE_MATTER);
+            event.accept(ModItems.YELLOW_MATTER);
+            event.accept(ModItems.LIME_MATTER);
+            event.accept(ModItems.GREEN_MATTER);
+            event.accept(ModItems.CYAN_MATTER);
+            event.accept(ModItems.LIGHT_BLUE_MATTER);
+            event.accept(ModItems.BLUE_MATTER);
+            event.accept(ModItems.PURPLE_MATTER);
+            event.accept(ModItems.MAGENTA_MATTER);
+            event.accept(ModItems.PINK_MATTER);
+            event.accept(ModItems.WHITE_MATTER);
+            event.accept(ModItems.GRAY_MATTER);
+            event.accept(ModItems.CELESTIAL_MATTER);
         }
         if(event.getTabKey() == CreativeModeTabs.BUILDING_BLOCKS) {
             event.accept(ModBlocks.ORANGE_MATTER_BLOCK);
+            event.accept(ModBlocks.YELLOW_MATTER_BLOCK);
+            event.accept(ModBlocks.LIME_MATTER_BLOCK);
+            event.accept(ModBlocks.GREEN_MATTER_BLOCK);
+            event.accept(ModBlocks.CYAN_MATTER_BLOCK);
+            event.accept(ModBlocks.LIGHT_BLUE_MATTER_BLOCK);
+            event.accept(ModBlocks.BLUE_MATTER_BLOCK);
+            event.accept(ModBlocks.PURPLE_MATTER_BLOCK);
+            event.accept(ModBlocks.MAGENTA_MATTER_BLOCK);
+            event.accept(ModBlocks.PINK_MATTER_BLOCK);
+            event.accept(ModBlocks.WHITE_MATTER_BLOCK);
+            event.accept(ModBlocks.GRAY_MATTER_BLOCK);
+            event.accept(ModBlocks.CELESTIAL_MATTER_BLOCK);
         }
     }
 }

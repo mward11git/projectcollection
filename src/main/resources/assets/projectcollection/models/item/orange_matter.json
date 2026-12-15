@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "projectcollection:item/matter/orange_matter"
-  }
-}

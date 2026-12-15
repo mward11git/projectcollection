@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "projectcollection:block/light_blue_matter_block"
+  }
+}

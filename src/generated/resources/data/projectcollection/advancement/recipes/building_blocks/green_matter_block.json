@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_green_matter": {
+      "conditions": {
+        "items": [
+          {
+            "items": "projectcollection:green_matter"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "projectcollection:green_matter_block"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_green_matter"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "projectcollection:green_matter_block"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_orange_matter_block": {
+      "conditions": {
+        "items": [
+          {
+            "items": "projectcollection:gray_matter_block"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "projectcollection:gray_matter_from_block"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_orange_matter_block"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "projectcollection:gray_matter_from_block"
+    ]
+  }
+}

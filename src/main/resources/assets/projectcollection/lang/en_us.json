@@ -2,6 +2,30 @@
   "creativetab.projectcollection.projectcollection": "ProjectCollection",
 
   "item.projectcollection.orange_matter": "Orange Matter",
+  "item.projectcollection.yellow_matter": "Yellow Matter",
+  "item.projectcollection.lime_matter": "Lime Matter",
+  "item.projectcollection.green_matter": "Green Matter",
+  "item.projectcollection.cyan_matter": "Cyan Matter",
+  "item.projectcollection.light_blue_matter": "Light Blue Matter",
+  "item.projectcollection.blue_matter": "Blue Matter",
+  "item.projectcollection.purple_matter": "Purple Matter",
+  "item.projectcollection.magenta_matter": "Magenta Matter",
+  "item.projectcollection.pink_matter": "Pink Matter",
+  "item.projectcollection.white_matter": "White Matter",
+  "item.projectcollection.gray_matter": "Gray Matter",
+  "item.projectcollection.celestial_matter": "Celestial Matter",
 
-  "block.projectcollection.orange_matter_block": "Orange Matter Block"
+  "block.projectcollection.orange_matter_block": "Orange Matter Block",
+  "block.projectcollection.yellow_matter_block": "Yellow Matter Block",
+  "block.projectcollection.lime_matter_block": "Lime Matter Block",
+  "block.projectcollection.green_matter_block": "Green Matter Block",
+  "block.projectcollection.cyan_matter_block": "Cyan Matter Block",
+  "block.projectcollection.light_blue_matter_block": "Light Blue Matter Block",
+  "block.projectcollection.blue_matter_block": "Blue Matter Block",
+  "block.projectcollection.purple_matter_block": "Purple Matter Block",
+  "block.projectcollection.magenta_matter_block": "Magenta Matter Block",
+  "block.projectcollection.pink_matter_block": "Pink Matter Block",
+  "block.projectcollection.white_matter_block": "White Matter Block",
+  "block.projectcollection.gray_matter_block": "Gray Matter Block",
+  "block.projectcollection.celestial_matter_block": "Celestial Matter Block"
 }

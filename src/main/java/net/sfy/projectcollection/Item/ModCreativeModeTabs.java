@@ -7,7 +7,7 @@ import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.ItemStack;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredRegister;
-import net.sfy.projectcollection.Block.ModBlocks;
+import net.sfy.projectcollection.block.ModBlocks;
 import net.sfy.projectcollection.ProjectCollection;
 
 import java.util.function.Supplier;
@@ -23,6 +23,30 @@ public class ModCreativeModeTabs {
                     .displayItems((itemDisplayParameters, output) -> {
                         output.accept(ModItems.ORANGE_MATTER);
                         output.accept(ModBlocks.ORANGE_MATTER_BLOCK);
+                        output.accept(ModItems.YELLOW_MATTER);
+                        output.accept(ModBlocks.YELLOW_MATTER_BLOCK);
+                        output.accept(ModItems.LIME_MATTER);
+                        output.accept(ModBlocks.LIME_MATTER_BLOCK);
+                        output.accept(ModItems.GREEN_MATTER);
+                        output.accept(ModBlocks.GREEN_MATTER_BLOCK);
+                        output.accept(ModItems.CYAN_MATTER);
+                        output.accept(ModBlocks.CYAN_MATTER_BLOCK);
+                        output.accept(ModItems.LIGHT_BLUE_MATTER);
+                        output.accept(ModBlocks.LIGHT_BLUE_MATTER_BLOCK);
+                        output.accept(ModItems.BLUE_MATTER);
+                        output.accept(ModBlocks.BLUE_MATTER_BLOCK);
+                        output.accept(ModItems.PURPLE_MATTER);
+                        output.accept(ModBlocks.PURPLE_MATTER_BLOCK);
+                        output.accept(ModItems.MAGENTA_MATTER);
+                        output.accept(ModBlocks.MAGENTA_MATTER_BLOCK);
+                        output.accept(ModItems.PINK_MATTER);
+                        output.accept(ModBlocks.PINK_MATTER_BLOCK);
+                        output.accept(ModItems.WHITE_MATTER);
+                        output.accept(ModBlocks.WHITE_MATTER_BLOCK);
+                        output.accept(ModItems.GRAY_MATTER);
+                        output.accept(ModBlocks.GRAY_MATTER_BLOCK);
+                        output.accept(ModItems.CELESTIAL_MATTER);
+                        output.accept(ModBlocks.CELESTIAL_MATTER_BLOCK);
                     })
                     .build());
 

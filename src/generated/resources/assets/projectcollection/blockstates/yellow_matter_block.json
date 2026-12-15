@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "projectcollection:block/yellow_matter_block"
+    }
+  }
+}

@@ -2,6 +2,32 @@
   "creativetab.projectcollection.projectcollection": "ProjectCollection",
 
   "item.projectcollection.orange_matter": "オレンジマター",
+  "item.projectcollection.yellow_matter": "イエローマター",
+  "item.projectcollection.lime_matter": "ライムマター",
+  "item.projectcollection.green_matter": "グリーンマター",
+  "item.projectcollection.cyan_matter": "シアンマター",
+  "item.projectcollection.light_blue_matter": "ライトブルーマター",
+  "item.projectcollection.blue_matter": "ブルーマター",
+  "item.projectcollection.purple_matter": "パープルマター",
+  "item.projectcollection.magenta_matter": "マゼンタマター",
+  "item.projectcollection.pink_matter": "ピンクマター",
+  "item.projectcollection.gray_matter": "グレーマター",
+  "item.projectcollection.white_matter": "ホワイトマター",
+  "item.projectcollection.celestial_matter": "セレスティアルマター",
 
-  "block.projectcollection.orange_matter_block": "オレンジマターブロック"
+  "block.projectcollection.orange_matter_block": "オレンジマターブロック",
+  "block.projectcollection.yellow_matter_block": "イエローマターブロック",
+  "block.projectcollection.lime_matter_block": "ライムマターブロック",
+  "block.projectcollection.green_matter_block": "グリーンマターブロック",
+  "block.projectcollection.cyan_matter_block": "シアンマターブロック",
+  "block.projectcollection.light_blue_matter_block": "ライトブルーマターブロック",
+  "block.projectcollection.blue_matter_block": "ブルーマターブロック",
+  "block.projectcollection.purple_matter_block": "パープルマターブロック",
+  "block.projectcollection.magenta_matter_block": "マゼンタマターブロック",
+  "block.projectcollection.pink_matter_block": "ピンクマターブロック",
+  "block.projectcollection.white_matter_block": "ホワイトマターブロック",
+  "block.projectcollection.gray_matter_block": "グレーマターブロック",
+  "block.projectcollection.celestial_matter_block": "セレスティアルマターブロック",
+
+  "emc.projecte.tooltip":"EMC: %1$s"
 }
