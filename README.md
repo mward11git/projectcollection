@@ -1,5 +1,11 @@
 # ProjectCollection
-A remake of some ExtendedExchange features to 1.21.1
+ProjectE addon for NeoForge 1.21.1 adding EMC generation and automation
+=======
+Currently Done:
+- Matter
+  - Orange, Yellow, Lime, Green, Cyan, Light Blue, Blue, Purple, Magenta, Pink, White, Gray, Celestial
+- Matter Blocks
+  - See: Matter
 
 Todo:
 - EMC Links
@@ -20,7 +26,7 @@ Todo:
   - Magnum
   - Colossal
 - Matter
-  - Magenta, Pink, Purple, Violet, Blue, Cyan, Green, Lime, Yellow, Orange, White, Fading, Final Shard
+  - "Final Shard"-esque tier
 - Knowledge Sharing Book
 - Arcane Transmutation Tablet
 - Compressed Energy Collector
