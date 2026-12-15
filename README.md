@@ -31,3 +31,8 @@ Todo:
 - Arcane Transmutation Tablet
 - Compressed Energy Collector
   - MK1 thru 16
+
+
+
+# Requires ProjectE 1.21.1-PE1.0.1 or Newer
+[CurseForge](https://www.curseforge.com/minecraft/mc-mods/projecte)
