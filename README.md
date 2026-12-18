@@ -6,6 +6,9 @@ Currently Done:
   - Orange, Yellow, Lime, Green, Cyan, Light Blue, Blue, Purple, Magenta, Pink, White, Gray, Celestial
 - Matter Blocks
   - See: Matter
+- Energy Collectors
+  - MK1 thru 16
+  - Server TPS friendly, updates every second
 
 Todo:
 - EMC Links
@@ -13,9 +16,6 @@ Todo:
   - Personal
   - Refined
   - Compressed Refined
-- Energy Collectors
-  - Server TPS friendly. Once per second
-  - MK1 thru 16
 - Antimatter Relays
   - MK1 thru 16
 - Power Flowers
