@@ -1,10 +1,13 @@
 package net.sfy.projectcollection;
 
 import net.minecraft.world.item.CreativeModeTabs;
+import net.neoforged.neoforge.common.NeoForge;
 import net.neoforged.neoforge.event.BuildCreativeModeTabContentsEvent;
 import net.sfy.projectcollection.block.ModBlocks;
 import net.sfy.projectcollection.Item.ModCreativeModeTabs;
 import net.sfy.projectcollection.Item.ModItems;
+import net.sfy.projectcollection.blockentity.ModBlockEntities;
+import net.sfy.projectcollection.emc.EmcSyncEvents;
 import org.slf4j.Logger;
 
 import com.mojang.logging.LogUtils;
@@ -22,7 +25,9 @@ public class ProjectCollection {
         ModCreativeModeTabs.register(modEventBus);
         ModItems.register(modEventBus);
         ModBlocks.register(modEventBus);
+        ModBlockEntities.register(modEventBus);
         modEventBus.addListener(this::addCreative);
+        NeoForge.EVENT_BUS.addListener(EmcSyncEvents::onServerTick);
     }
 
     private void addCreative(BuildCreativeModeTabContentsEvent event) {
@@ -55,6 +60,24 @@ public class ProjectCollection {
             event.accept(ModBlocks.WHITE_MATTER_BLOCK);
             event.accept(ModBlocks.GRAY_MATTER_BLOCK);
             event.accept(ModBlocks.CELESTIAL_MATTER_BLOCK);
+        }
+        if(event.getTabKey() == CreativeModeTabs.FUNCTIONAL_BLOCKS) {
+            event.accept(ModBlocks.ENERGY_COLLECTOR_MK1);
+            event.accept(ModBlocks.ENERGY_COLLECTOR_MK2);
+            event.accept(ModBlocks.ENERGY_COLLECTOR_MK3);
+            event.accept(ModBlocks.ENERGY_COLLECTOR_MK4);
+            event.accept(ModBlocks.ENERGY_COLLECTOR_MK5);
+            event.accept(ModBlocks.ENERGY_COLLECTOR_MK6);
+            event.accept(ModBlocks.ENERGY_COLLECTOR_MK7);
+            event.accept(ModBlocks.ENERGY_COLLECTOR_MK8);
+            event.accept(ModBlocks.ENERGY_COLLECTOR_MK9);
+            event.accept(ModBlocks.ENERGY_COLLECTOR_MK10);
+            event.accept(ModBlocks.ENERGY_COLLECTOR_MK11);
+            event.accept(ModBlocks.ENERGY_COLLECTOR_MK12);
+            event.accept(ModBlocks.ENERGY_COLLECTOR_MK13);
+            event.accept(ModBlocks.ENERGY_COLLECTOR_MK14);
+            event.accept(ModBlocks.ENERGY_COLLECTOR_MK15);
+            event.accept(ModBlocks.ENERGY_COLLECTOR_MK16);
         }
     }
 }

@@ -17,6 +17,8 @@ public class ModBlocks {
     public static final DeferredRegister.Blocks BLOCKS =
             DeferredRegister.createBlocks(ProjectCollection.MODID);
 
+    // Matter Blocks
+
     public static final DeferredBlock<MatterBlock> ORANGE_MATTER_BLOCK = registerBlock("orange_matter_block",
             () -> new MatterBlock(
                     BlockBehaviour.Properties.of()
@@ -108,6 +110,124 @@ public class ModBlocks {
                             .requiresCorrectToolForDrops(),
                     EnumMatterType.RED_MATTER
             ));
+
+    // Energy Collectors
+
+    public static final DeferredBlock<EnergyCollectorBlock> ENERGY_COLLECTOR_MK1 = registerBlock("energy_collector_mk1",
+            () -> new EnergyCollectorBlock(
+                    BlockBehaviour.Properties.of()
+                            .strength(5f, 5f)
+                            .requiresCorrectToolForDrops(),
+                    1
+            ));
+    public static final DeferredBlock<EnergyCollectorBlock> ENERGY_COLLECTOR_MK2 = registerBlock("energy_collector_mk2",
+            () -> new EnergyCollectorBlock(
+                    BlockBehaviour.Properties.of()
+                            .strength(5f, 5f)
+                            .requiresCorrectToolForDrops(),
+                    4
+            ));
+    public static final DeferredBlock<EnergyCollectorBlock> ENERGY_COLLECTOR_MK3 = registerBlock("energy_collector_mk3",
+            () -> new EnergyCollectorBlock(
+                    BlockBehaviour.Properties.of()
+                            .strength(5f, 5f)
+                            .requiresCorrectToolForDrops(),
+                    16
+            ));
+    public static final DeferredBlock<EnergyCollectorBlock> ENERGY_COLLECTOR_MK4 = registerBlock("energy_collector_mk4",
+            () -> new EnergyCollectorBlock(
+                    BlockBehaviour.Properties.of()
+                            .strength(5f, 5f)
+                            .requiresCorrectToolForDrops(),
+                    64
+            ));
+    public static final DeferredBlock<EnergyCollectorBlock> ENERGY_COLLECTOR_MK5 = registerBlock("energy_collector_mk5",
+            () -> new EnergyCollectorBlock(
+                    BlockBehaviour.Properties.of()
+                            .strength(5f, 5f)
+                            .requiresCorrectToolForDrops(),
+                    256
+            ));
+    public static final DeferredBlock<EnergyCollectorBlock> ENERGY_COLLECTOR_MK6 = registerBlock("energy_collector_mk6",
+            () -> new EnergyCollectorBlock(
+                    BlockBehaviour.Properties.of()
+                            .strength(5f, 5f)
+                            .requiresCorrectToolForDrops(),
+                    1024
+            ));
+    public static final DeferredBlock<EnergyCollectorBlock> ENERGY_COLLECTOR_MK7 = registerBlock("energy_collector_mk7",
+            () -> new EnergyCollectorBlock(
+                    BlockBehaviour.Properties.of()
+                            .strength(5f, 5f)
+                            .requiresCorrectToolForDrops(),
+                    4096
+            ));
+    public static final DeferredBlock<EnergyCollectorBlock> ENERGY_COLLECTOR_MK8 = registerBlock("energy_collector_mk8",
+            () -> new EnergyCollectorBlock(
+                    BlockBehaviour.Properties.of()
+                            .strength(5f, 5f)
+                            .requiresCorrectToolForDrops(),
+                    16384
+            ));
+    public static final DeferredBlock<EnergyCollectorBlock> ENERGY_COLLECTOR_MK9 = registerBlock("energy_collector_mk9",
+            () -> new EnergyCollectorBlock(
+                    BlockBehaviour.Properties.of()
+                            .strength(5f, 5f)
+                            .requiresCorrectToolForDrops(),
+                    65536
+            ));
+    public static final DeferredBlock<EnergyCollectorBlock> ENERGY_COLLECTOR_MK10 = registerBlock("energy_collector_mk10",
+            () -> new EnergyCollectorBlock(
+                    BlockBehaviour.Properties.of()
+                            .strength(5f, 5f)
+                            .requiresCorrectToolForDrops(),
+                    262144
+            ));
+    public static final DeferredBlock<EnergyCollectorBlock> ENERGY_COLLECTOR_MK11 = registerBlock("energy_collector_mk11",
+            () -> new EnergyCollectorBlock(
+                    BlockBehaviour.Properties.of()
+                            .strength(5f, 5f)
+                            .requiresCorrectToolForDrops(),
+                    1048576
+            ));
+    public static final DeferredBlock<EnergyCollectorBlock> ENERGY_COLLECTOR_MK12 = registerBlock("energy_collector_mk12",
+            () -> new EnergyCollectorBlock(
+                    BlockBehaviour.Properties.of()
+                            .strength(5f, 5f)
+                            .requiresCorrectToolForDrops(),
+                    4194304
+            ));
+    public static final DeferredBlock<EnergyCollectorBlock> ENERGY_COLLECTOR_MK13 = registerBlock("energy_collector_mk13",
+            () -> new EnergyCollectorBlock(
+                    BlockBehaviour.Properties.of()
+                            .strength(5f, 5f)
+                            .requiresCorrectToolForDrops(),
+                    16777216
+            ));
+    public static final DeferredBlock<EnergyCollectorBlock> ENERGY_COLLECTOR_MK14 = registerBlock("energy_collector_mk14",
+            () -> new EnergyCollectorBlock(
+                    BlockBehaviour.Properties.of()
+                            .strength(5f, 5f)
+                            .requiresCorrectToolForDrops(),
+                    67108864
+            ));
+    public static final DeferredBlock<EnergyCollectorBlock> ENERGY_COLLECTOR_MK15 = registerBlock("energy_collector_mk15",
+            () -> new EnergyCollectorBlock(
+                    BlockBehaviour.Properties.of()
+                            .strength(5f, 5f)
+                            .requiresCorrectToolForDrops(),
+                    268435456
+            ));
+    public static final DeferredBlock<EnergyCollectorBlock> ENERGY_COLLECTOR_MK16 = registerBlock("energy_collector_mk16",
+            () -> new EnergyCollectorBlock(
+                    BlockBehaviour.Properties.of()
+                            .strength(5f, 5f)
+                            .requiresCorrectToolForDrops(),
+                    1073741824
+            ));
+
+
+
     private static <T extends Block> DeferredBlock<T> registerBlock(String name, Supplier<T> block) {
         DeferredBlock<T> toReturn = BLOCKS.register(name, block);
         registerBlockItem(name, toReturn);

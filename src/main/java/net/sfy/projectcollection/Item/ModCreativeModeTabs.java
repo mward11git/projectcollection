@@ -47,6 +47,23 @@ public class ModCreativeModeTabs {
                         output.accept(ModBlocks.GRAY_MATTER_BLOCK);
                         output.accept(ModItems.CELESTIAL_MATTER);
                         output.accept(ModBlocks.CELESTIAL_MATTER_BLOCK);
+
+                        output.accept(ModBlocks.ENERGY_COLLECTOR_MK1);
+                        output.accept(ModBlocks.ENERGY_COLLECTOR_MK2);
+                        output.accept(ModBlocks.ENERGY_COLLECTOR_MK3);
+                        output.accept(ModBlocks.ENERGY_COLLECTOR_MK4);
+                        output.accept(ModBlocks.ENERGY_COLLECTOR_MK5);
+                        output.accept(ModBlocks.ENERGY_COLLECTOR_MK6);
+                        output.accept(ModBlocks.ENERGY_COLLECTOR_MK7);
+                        output.accept(ModBlocks.ENERGY_COLLECTOR_MK8);
+                        output.accept(ModBlocks.ENERGY_COLLECTOR_MK9);
+                        output.accept(ModBlocks.ENERGY_COLLECTOR_MK10);
+                        output.accept(ModBlocks.ENERGY_COLLECTOR_MK11);
+                        output.accept(ModBlocks.ENERGY_COLLECTOR_MK12);
+                        output.accept(ModBlocks.ENERGY_COLLECTOR_MK13);
+                        output.accept(ModBlocks.ENERGY_COLLECTOR_MK14);
+                        output.accept(ModBlocks.ENERGY_COLLECTOR_MK15);
+                        output.accept(ModBlocks.ENERGY_COLLECTOR_MK16);
                     })
                     .build());
 

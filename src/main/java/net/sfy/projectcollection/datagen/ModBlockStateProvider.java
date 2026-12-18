@@ -27,6 +27,23 @@ public class ModBlockStateProvider extends BlockStateProvider {
         blockWithItem(ModBlocks.WHITE_MATTER_BLOCK);
         blockWithItem(ModBlocks.GRAY_MATTER_BLOCK);
         blockWithItem(ModBlocks.CELESTIAL_MATTER_BLOCK);
+
+        blockWithItem(ModBlocks.ENERGY_COLLECTOR_MK1);
+        blockWithItem(ModBlocks.ENERGY_COLLECTOR_MK2);
+        blockWithItem(ModBlocks.ENERGY_COLLECTOR_MK3);
+        blockWithItem(ModBlocks.ENERGY_COLLECTOR_MK4);
+        blockWithItem(ModBlocks.ENERGY_COLLECTOR_MK5);
+        blockWithItem(ModBlocks.ENERGY_COLLECTOR_MK6);
+        blockWithItem(ModBlocks.ENERGY_COLLECTOR_MK7);
+        blockWithItem(ModBlocks.ENERGY_COLLECTOR_MK8);
+        blockWithItem(ModBlocks.ENERGY_COLLECTOR_MK9);
+        blockWithItem(ModBlocks.ENERGY_COLLECTOR_MK10);
+        blockWithItem(ModBlocks.ENERGY_COLLECTOR_MK11);
+        blockWithItem(ModBlocks.ENERGY_COLLECTOR_MK12);
+        blockWithItem(ModBlocks.ENERGY_COLLECTOR_MK13);
+        blockWithItem(ModBlocks.ENERGY_COLLECTOR_MK14);
+        blockWithItem(ModBlocks.ENERGY_COLLECTOR_MK15);
+        blockWithItem(ModBlocks.ENERGY_COLLECTOR_MK16);
     }
     private void blockWithItem(DeferredBlock<?> deferredBlock) {
         simpleBlockWithItem(deferredBlock.get(), cubeAll(deferredBlock.get()));

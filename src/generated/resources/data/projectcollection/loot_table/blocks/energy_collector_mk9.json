@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "projectcollection:energy_collector_mk9"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "projectcollection:blocks/energy_collector_mk9"
+}

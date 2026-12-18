@@ -30,6 +30,22 @@ public class ModBlockLootTableProvider extends BlockLootSubProvider {
         dropSelf(ModBlocks.GRAY_MATTER_BLOCK.get());
         dropSelf(ModBlocks.CELESTIAL_MATTER_BLOCK.get());
 
+        dropSelf(ModBlocks.ENERGY_COLLECTOR_MK1.get());
+        dropSelf(ModBlocks.ENERGY_COLLECTOR_MK2.get());
+        dropSelf(ModBlocks.ENERGY_COLLECTOR_MK3.get());
+        dropSelf(ModBlocks.ENERGY_COLLECTOR_MK4.get());
+        dropSelf(ModBlocks.ENERGY_COLLECTOR_MK5.get());
+        dropSelf(ModBlocks.ENERGY_COLLECTOR_MK6.get());
+        dropSelf(ModBlocks.ENERGY_COLLECTOR_MK7.get());
+        dropSelf(ModBlocks.ENERGY_COLLECTOR_MK8.get());
+        dropSelf(ModBlocks.ENERGY_COLLECTOR_MK9.get());
+        dropSelf(ModBlocks.ENERGY_COLLECTOR_MK10.get());
+        dropSelf(ModBlocks.ENERGY_COLLECTOR_MK11.get());
+        dropSelf(ModBlocks.ENERGY_COLLECTOR_MK12.get());
+        dropSelf(ModBlocks.ENERGY_COLLECTOR_MK13.get());
+        dropSelf(ModBlocks.ENERGY_COLLECTOR_MK14.get());
+        dropSelf(ModBlocks.ENERGY_COLLECTOR_MK15.get());
+        dropSelf(ModBlocks.ENERGY_COLLECTOR_MK16.get());
     }
 
     @Override

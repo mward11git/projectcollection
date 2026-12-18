@@ -29,5 +29,24 @@
   "block.projectcollection.gray_matter_block": "グレーマターブロック",
   "block.projectcollection.celestial_matter_block": "セレスティアルマターブロック",
 
+  "block.projectcollection.energy_collector_mk1": "エナジーコレクターMK1",
+  "block.projectcollection.energy_collector_mk2": "エナジーコレクターMK2",
+  "block.projectcollection.energy_collector_mk3": "エナジーコレクターMK3",
+  "block.projectcollection.energy_collector_mk4": "エナジーコレクターMK4",
+  "block.projectcollection.energy_collector_mk5": "エナジーコレクターMK5",
+  "block.projectcollection.energy_collector_mk6": "エナジーコレクターMK6",
+  "block.projectcollection.energy_collector_mk7": "エナジーコレクターMK7",
+  "block.projectcollection.energy_collector_mk8": "エナジーコレクターMK8",
+  "block.projectcollection.energy_collector_mk9": "エナジーコレクターMK9",
+  "block.projectcollection.energy_collector_mk10": "エナジーコレクターMK10",
+  "block.projectcollection.energy_collector_mk11": "エナジーコレクターMK11",
+  "block.projectcollection.energy_collector_mk12": "エナジーコレクターMK12",
+  "block.projectcollection.energy_collector_mk13": "エナジーコレクターMK13",
+  "block.projectcollection.energy_collector_mk14": "エナジーコレクターMK14",
+  "block.projectcollection.energy_collector_mk15": "エナジーコレクターMK15",
+  "block.projectcollection.energy_collector_mk16": "エナジーコレクターMK16",
+
+
+
   "emc.projecte.tooltip":"EMC: %1$s"
 }

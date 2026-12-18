@@ -27,5 +27,22 @@
   "block.projectcollection.pink_matter_block": "Pink Matter Block",
   "block.projectcollection.white_matter_block": "White Matter Block",
   "block.projectcollection.gray_matter_block": "Gray Matter Block",
-  "block.projectcollection.celestial_matter_block": "Celestial Matter Block"
+  "block.projectcollection.celestial_matter_block": "Celestial Matter Block",
+
+  "block.projectcollection.energy_collector_mk1": "Energy Collector MK1",
+  "block.projectcollection.energy_collector_mk2": "Energy Collector MK2",
+  "block.projectcollection.energy_collector_mk3": "Energy Collector MK3",
+  "block.projectcollection.energy_collector_mk4": "Energy Collector MK4",
+  "block.projectcollection.energy_collector_mk5": "Energy Collector MK5",
+  "block.projectcollection.energy_collector_mk6": "Energy Collector MK6",
+  "block.projectcollection.energy_collector_mk7": "Energy Collector MK7",
+  "block.projectcollection.energy_collector_mk8": "Energy Collector MK8",
+  "block.projectcollection.energy_collector_mk9": "Energy Collector MK9",
+  "block.projectcollection.energy_collector_mk10": "Energy Collector MK10",
+  "block.projectcollection.energy_collector_mk11": "Energy Collector MK11",
+  "block.projectcollection.energy_collector_mk12": "Energy Collector MK12",
+  "block.projectcollection.energy_collector_mk13": "Energy Collector MK13",
+  "block.projectcollection.energy_collector_mk14": "Energy Collector MK14",
+  "block.projectcollection.energy_collector_mk15": "Energy Collector MK15",
+  "block.projectcollection.energy_collector_mk16": "Energy Collector MK16"
 }
