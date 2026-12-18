@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "projecte:collector_mk3"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "projectcollection:energy_collector_mk3"
+  }
+}

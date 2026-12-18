@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "projectcollection:energy_collector_mk5"
+    },
+    {
+      "item": "projectcollection:lime_matter"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "projectcollection:energy_collector_mk6"
+  }
+}

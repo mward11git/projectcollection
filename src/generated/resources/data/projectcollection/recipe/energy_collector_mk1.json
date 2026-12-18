@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "projecte:aeternalis_fuel_block"
+    },
+    "F": {
+      "item": "minecraft:furnace"
+    },
+    "G": {
+      "item": "minecraft:glowstone"
+    },
+    "S": {
+      "item": "minecraft:glass"
+    }
+  },
+  "pattern": [
+    "GSG",
+    "GAG",
+    "GFG"
+  ],
+  "result": {
+    "count": 1,
+    "id": "projectcollection:energy_collector_mk1"
+  }
+}
