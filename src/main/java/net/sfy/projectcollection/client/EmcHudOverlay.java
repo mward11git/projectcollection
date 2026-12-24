@@ -68,12 +68,12 @@ public class EmcHudOverlay {
             lastUpdateTick = currentTick;
         }
 
-        String text = "EMC: " + String.format("%.2E", emc.doubleValue());
+        String text = "EMC: " + String.format("%,d", emc);
 
         if (emcSecond.signum() > 0) {
-            text += " (+" + String.format("%.2E", emcSecond.doubleValue()) + "/s)";
+            text += " (+" + String.format("%,d", emcSecond) + "/s)";
         } else if (emcSecond.signum() < 0) {
-            text += " (" + String.format("%.2E", emcSecond.doubleValue()) + "/s)";
+            text += " (" + String.format("%,d", emcSecond) + "/s)";
         }
 
         if  (emc.signum() == 0) {
