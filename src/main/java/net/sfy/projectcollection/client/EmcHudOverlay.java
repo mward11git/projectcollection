@@ -4,6 +4,7 @@ import moze_intel.projecte.api.capabilities.IKnowledgeProvider;
 import moze_intel.projecte.api.capabilities.PECapabilities;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.client.multiplayer.ClientLevel;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceLocation;
 import net.neoforged.api.distmarker.Dist;
@@ -22,6 +23,7 @@ import java.math.BigInteger;
 public class EmcHudOverlay {
 
     private static BigInteger previousEmc = null;
+    private static ClientLevel previousLevel = null;
     private static BigInteger emcSecond = BigInteger.ZERO;
     private static long lastUpdateTick = -1;
 
@@ -56,6 +58,7 @@ public class EmcHudOverlay {
 
         long currentTick = minecraft.level.getGameTime();
 
+
         if (lastUpdateTick < 0) {
             lastUpdateTick = currentTick;
             previousEmc = emc;
@@ -66,6 +69,14 @@ public class EmcHudOverlay {
 
             previousEmc = emc;
             lastUpdateTick = currentTick;
+        }
+
+        if (minecraft.level != previousLevel) {
+            previousLevel = minecraft.level;
+
+            previousEmc = emc;
+            emcSecond = BigInteger.ZERO;
+            lastUpdateTick = minecraft.level.getGameTime();
         }
 
         String text = "EMC: " + String.format("%,d", emc);
