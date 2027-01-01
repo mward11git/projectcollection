@@ -44,6 +44,9 @@ public class EmcHudOverlay {
         if (minecraft.player == null || minecraft.options.hideGui) {
             return;
         }
+        if (minecraft.level == null) {
+            return;
+        }
 
         IKnowledgeProvider knowledge =
                 minecraft.player.getCapability(
@@ -58,6 +61,13 @@ public class EmcHudOverlay {
 
         long currentTick = minecraft.level.getGameTime();
 
+        if (minecraft.level != previousLevel) {
+            previousLevel = minecraft.level;
+
+            previousEmc = emc;
+            emcSecond = BigInteger.ZERO;
+            lastUpdateTick = currentTick;
+        }
 
         if (lastUpdateTick < 0) {
             lastUpdateTick = currentTick;
@@ -71,13 +81,6 @@ public class EmcHudOverlay {
             lastUpdateTick = currentTick;
         }
 
-        if (minecraft.level != previousLevel) {
-            previousLevel = minecraft.level;
-
-            previousEmc = emc;
-            emcSecond = BigInteger.ZERO;
-            lastUpdateTick = minecraft.level.getGameTime();
-        }
 
         String text = "EMC: " + String.format("%,d", emc);
 
