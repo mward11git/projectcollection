@@ -17,7 +17,7 @@ public class ModBlockEntities {
             );
 
     public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<EnergyCollectorBlockEntity>>
-    ENERGY_COLLECTOR = BLOCK_ENTITY_TYPES.register(
+            ENERGY_COLLECTOR = BLOCK_ENTITY_TYPES.register(
             "energy_collector",
             () -> BlockEntityType.Builder.of(
                     EnergyCollectorBlockEntity::new,
@@ -37,8 +37,9 @@ public class ModBlockEntities {
                     ModBlocks.ENERGY_COLLECTOR_MK14.get(),
                     ModBlocks.ENERGY_COLLECTOR_MK15.get(),
                     ModBlocks.ENERGY_COLLECTOR_MK16.get()
-                    ).build(null)
-            );
+            ).build(null)
+    );
+
     public static void register(IEventBus eventBus) {
         BLOCK_ENTITY_TYPES.register(eventBus);
     }

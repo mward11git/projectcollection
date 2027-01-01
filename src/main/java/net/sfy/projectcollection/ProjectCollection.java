@@ -1,18 +1,17 @@
 package net.sfy.projectcollection;
 
 import net.minecraft.world.item.CreativeModeTabs;
+import net.neoforged.bus.api.IEventBus;
+import net.neoforged.fml.ModContainer;
+import net.neoforged.fml.common.Mod;
 import net.neoforged.neoforge.common.NeoForge;
 import net.neoforged.neoforge.event.BuildCreativeModeTabContentsEvent;
 import net.sfy.projectcollection.block.ModBlocks;
-import net.sfy.projectcollection.item.ModCreativeModeTabs;
-import net.sfy.projectcollection.item.ModItems;
 import net.sfy.projectcollection.blockentity.ModBlockEntities;
 import net.sfy.projectcollection.emc.EmcSyncEvents;
 import net.sfy.projectcollection.emc.EmcSyncManager;
-
-import net.neoforged.bus.api.IEventBus;
-import net.neoforged.fml.common.Mod;
-import net.neoforged.fml.ModContainer;
+import net.sfy.projectcollection.item.ModCreativeModeTabs;
+import net.sfy.projectcollection.item.ModItems;
 
 @Mod(ProjectCollection.MODID)
 public class ProjectCollection {

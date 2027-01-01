@@ -51,8 +51,8 @@ public class EnergyCollectorBlock extends BaseEntityBlock {
         super.setPlacedBy(level, blockPos, blockState, placer, itemStack);
 
         if (!level.isClientSide()
-            && placer instanceof Player player
-            && level.getBlockEntity(blockPos) instanceof
+                && placer instanceof Player player
+                && level.getBlockEntity(blockPos) instanceof
                 EnergyCollectorBlockEntity energyCollectorBlockEntity) {
             energyCollectorBlockEntity.setOwner(player.getUUID());
         }

@@ -1,8 +1,7 @@
 package net.sfy.projectcollection.block;
 
-import moze_intel.projecte.gameObjs.blocks.IMatterBlock;
 import moze_intel.projecte.gameObjs.IMatterType;
-
+import moze_intel.projecte.gameObjs.blocks.IMatterBlock;
 import net.minecraft.world.level.block.Block;
 
 public class MatterBlock extends Block implements IMatterBlock {

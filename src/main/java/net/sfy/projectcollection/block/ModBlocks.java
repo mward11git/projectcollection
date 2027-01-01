@@ -8,8 +8,8 @@ import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredBlock;
 import net.neoforged.neoforge.registries.DeferredRegister;
-import net.sfy.projectcollection.item.ModItems;
 import net.sfy.projectcollection.ProjectCollection;
+import net.sfy.projectcollection.item.ModItems;
 
 import java.util.List;
 import java.util.function.Supplier;

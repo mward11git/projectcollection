@@ -21,7 +21,7 @@ public class EnergyCollectorBlockEntity extends BlockEntity {
     private int tickCounter = 0;
 
     public EnergyCollectorBlockEntity(BlockPos blockPos, BlockState blockState) {
-        super(ModBlockEntities.ENERGY_COLLECTOR.get(),  blockPos, blockState);
+        super(ModBlockEntities.ENERGY_COLLECTOR.get(), blockPos, blockState);
     }
 
     public void setOwner(UUID ownerUUID) {
@@ -43,7 +43,7 @@ public class EnergyCollectorBlockEntity extends BlockEntity {
                 .getPlayerList()
                 .getPlayer(collectorBlockEntity.ownerUUID);
 
-        if(owner == null) {
+        if (owner == null) {
             return;
         }
         collectorBlockEntity.tickCounter++;
@@ -51,8 +51,8 @@ public class EnergyCollectorBlockEntity extends BlockEntity {
         if (collectorBlockEntity.tickCounter >= 20) {
             collectorBlockEntity.tickCounter = 0;
 
-IKnowledgeProvider knowledge =
-        owner.getCapability(PECapabilities.KNOWLEDGE_CAPABILITY);
+            IKnowledgeProvider knowledge =
+                    owner.getCapability(PECapabilities.KNOWLEDGE_CAPABILITY);
 
             if (knowledge != null && blockState.getBlock() instanceof EnergyCollectorBlock energyCollectorBlock) {
                 long emcCycle = energyCollectorBlock.getEmcCycle();

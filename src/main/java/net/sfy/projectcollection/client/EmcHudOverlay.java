@@ -85,7 +85,7 @@ public class EmcHudOverlay {
             text += " (" + String.format("%,d", emcSecond) + "/s)";
         }
 
-        if  (emc.signum() == 0) {
+        if (emc.signum() == 0) {
             return;
         }
 

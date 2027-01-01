@@ -1,12 +1,12 @@
 package net.sfy.projectcollection.datagen;
 
+import moze_intel.projecte.gameObjs.PETags;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
 import net.minecraft.tags.BlockTags;
 import net.minecraft.world.level.block.Block;
 import net.neoforged.neoforge.common.data.BlockTagsProvider;
 import net.neoforged.neoforge.common.data.ExistingFileHelper;
-import moze_intel.projecte.gameObjs.PETags;
 import net.sfy.projectcollection.ProjectCollection;
 import net.sfy.projectcollection.block.EnergyCollectorBlock;
 import net.sfy.projectcollection.block.MatterBlock;

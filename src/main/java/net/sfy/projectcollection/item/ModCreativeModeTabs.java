@@ -7,8 +7,8 @@ import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.ItemStack;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredRegister;
-import net.sfy.projectcollection.block.ModBlocks;
 import net.sfy.projectcollection.ProjectCollection;
+import net.sfy.projectcollection.block.ModBlocks;
 
 import java.util.function.Supplier;
 
