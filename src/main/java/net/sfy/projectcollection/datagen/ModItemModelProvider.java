@@ -13,18 +13,8 @@ public class ModItemModelProvider extends ItemModelProvider {
 
     @Override
     protected void registerModels() {
-        basicItem(ModItems.ORANGE_MATTER.get());
-        basicItem(ModItems.YELLOW_MATTER.get());
-        basicItem(ModItems.LIME_MATTER.get());
-        basicItem(ModItems.GREEN_MATTER.get());
-        basicItem(ModItems.CYAN_MATTER.get());
-        basicItem(ModItems.LIGHT_BLUE_MATTER.get());
-        basicItem(ModItems.BLUE_MATTER.get());
-        basicItem(ModItems.PURPLE_MATTER.get());
-        basicItem(ModItems.MAGENTA_MATTER.get());
-        basicItem(ModItems.PINK_MATTER.get());
-        basicItem(ModItems.WHITE_MATTER.get());
-        basicItem(ModItems.GRAY_MATTER.get());
-        basicItem(ModItems.CELESTIAL_MATTER.get());
+        for (var item : ModItems.MATTER_ITEMS) {
+            basicItem(item.get());
+        }
     }
 }

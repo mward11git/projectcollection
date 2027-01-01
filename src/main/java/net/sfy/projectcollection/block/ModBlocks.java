@@ -11,6 +11,7 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 import net.sfy.projectcollection.item.ModItems;
 import net.sfy.projectcollection.ProjectCollection;
 
+import java.util.List;
 import java.util.function.Supplier;
 
 public class ModBlocks {
@@ -225,6 +226,41 @@ public class ModBlocks {
                             .requiresCorrectToolForDrops(),
                     1073741824
             ));
+
+    public static final List<DeferredBlock<MatterBlock>> MATTER_BLOCKS = List.of(
+            ORANGE_MATTER_BLOCK,
+            YELLOW_MATTER_BLOCK,
+            LIME_MATTER_BLOCK,
+            GREEN_MATTER_BLOCK,
+            CYAN_MATTER_BLOCK,
+            LIGHT_BLUE_MATTER_BLOCK,
+            BLUE_MATTER_BLOCK,
+            PURPLE_MATTER_BLOCK,
+            MAGENTA_MATTER_BLOCK,
+            PINK_MATTER_BLOCK,
+            WHITE_MATTER_BLOCK,
+            GRAY_MATTER_BLOCK,
+            CELESTIAL_MATTER_BLOCK
+    );
+
+    public static final List<DeferredBlock<EnergyCollectorBlock>> ENERGY_COLLECTORS = List.of(
+            ENERGY_COLLECTOR_MK1,
+            ENERGY_COLLECTOR_MK2,
+            ENERGY_COLLECTOR_MK3,
+            ENERGY_COLLECTOR_MK4,
+            ENERGY_COLLECTOR_MK5,
+            ENERGY_COLLECTOR_MK6,
+            ENERGY_COLLECTOR_MK7,
+            ENERGY_COLLECTOR_MK8,
+            ENERGY_COLLECTOR_MK9,
+            ENERGY_COLLECTOR_MK10,
+            ENERGY_COLLECTOR_MK11,
+            ENERGY_COLLECTOR_MK12,
+            ENERGY_COLLECTOR_MK13,
+            ENERGY_COLLECTOR_MK14,
+            ENERGY_COLLECTOR_MK15,
+            ENERGY_COLLECTOR_MK16
+    );
 
 
 

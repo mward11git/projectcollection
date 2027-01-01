@@ -6,6 +6,8 @@ import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
 import net.sfy.projectcollection.ProjectCollection;
 
+import java.util.List;
+
 public class ModItems {
     public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(ProjectCollection.MODID);
 
@@ -35,6 +37,22 @@ public class ModItems {
             () -> new Item(new Item.Properties()));
     public static final DeferredItem<Item> CELESTIAL_MATTER = ITEMS.register("celestial_matter",
             () -> new Item(new Item.Properties()));
+
+    public static final List<DeferredItem<Item>> MATTER_ITEMS = List.of(
+            ORANGE_MATTER,
+            YELLOW_MATTER,
+            LIME_MATTER,
+            GREEN_MATTER,
+            CYAN_MATTER,
+            LIGHT_BLUE_MATTER,
+            BLUE_MATTER,
+            PURPLE_MATTER,
+            MAGENTA_MATTER,
+            PINK_MATTER,
+            WHITE_MATTER,
+            GRAY_MATTER,
+            CELESTIAL_MATTER
+    );
 
     public static void register(IEventBus eventBus) {
         ITEMS.register(eventBus);
