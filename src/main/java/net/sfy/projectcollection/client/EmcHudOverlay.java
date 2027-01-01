@@ -69,11 +69,6 @@ public class EmcHudOverlay {
             lastUpdateTick = currentTick;
         }
 
-        if (lastUpdateTick < 0) {
-            lastUpdateTick = currentTick;
-            previousEmc = emc;
-        }
-
         if (currentTick - lastUpdateTick >= 20) {
             emcSecond = emc.subtract(previousEmc);
 

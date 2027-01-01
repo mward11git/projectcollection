@@ -59,10 +59,8 @@ IKnowledgeProvider knowledge =
                 knowledge.setEmc(
                         knowledge.getEmc().add(BigInteger.valueOf(emcCycle))
                 );
-                // knowledge.syncEmc(owner);
                 EmcSyncManager.markDirty(owner);
             }
-            collectorBlockEntity.setChanged();
         }
     }
 
@@ -76,8 +74,6 @@ IKnowledgeProvider knowledge =
         if (ownerUUID != null) {
             tag.putUUID("ownerUUID", ownerUUID);
         }
-
-        tag.putInt("tickCounter", tickCounter);
     }
 
     @Override
@@ -90,7 +86,5 @@ IKnowledgeProvider knowledge =
         ownerUUID = tag.hasUUID("ownerUUID")
                 ? tag.getUUID("ownerUUID")
                 : null;
-
-        tickCounter = tag.getInt("tickCounter");
     }
 }
