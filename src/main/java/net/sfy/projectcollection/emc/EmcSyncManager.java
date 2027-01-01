@@ -4,7 +4,6 @@ import moze_intel.projecte.api.capabilities.IKnowledgeProvider;
 import moze_intel.projecte.api.capabilities.PECapabilities;
 import net.minecraft.server.MinecraftServer;
 import net.minecraft.server.level.ServerPlayer;
-import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.neoforge.event.server.ServerStoppedEvent;
 
 import java.util.HashSet;
@@ -33,7 +32,6 @@ public class EmcSyncManager {
         DIRTY_PLAYERS.clear();
     }
 
-    @SubscribeEvent
     public static void onServerStopped(ServerStoppedEvent event) {
         DIRTY_PLAYERS.clear();
     }

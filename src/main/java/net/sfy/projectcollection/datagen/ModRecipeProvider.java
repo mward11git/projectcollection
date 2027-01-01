@@ -342,12 +342,12 @@ public class ModRecipeProvider extends RecipeProvider implements IConditionBuild
         ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, ModBlocks.ENERGY_COLLECTOR_MK11.get())
                 .requires(ModBlocks.ENERGY_COLLECTOR_MK10)
                 .requires(ModItems.PURPLE_MATTER)
-                .unlockedBy("has_blue_matter", has(ModItems.BLUE_MATTER))
+                .unlockedBy("has_purple_matter", has(ModItems.BLUE_MATTER))
                 .save(recipeOutput);
         ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, ModBlocks.ENERGY_COLLECTOR_MK12.get())
                 .requires(ModBlocks.ENERGY_COLLECTOR_MK11)
                 .requires(ModItems.MAGENTA_MATTER)
-                .unlockedBy("has_purple_matter", has(ModItems.PURPLE_MATTER))
+                .unlockedBy("has_magenta_matter", has(ModItems.PURPLE_MATTER))
                 .save(recipeOutput);
         ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, ModBlocks.ENERGY_COLLECTOR_MK13.get())
                 .requires(ModBlocks.ENERGY_COLLECTOR_MK12)

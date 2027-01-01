@@ -8,9 +8,7 @@ import net.sfy.projectcollection.Item.ModCreativeModeTabs;
 import net.sfy.projectcollection.Item.ModItems;
 import net.sfy.projectcollection.blockentity.ModBlockEntities;
 import net.sfy.projectcollection.emc.EmcSyncEvents;
-import org.slf4j.Logger;
-
-import com.mojang.logging.LogUtils;
+import net.sfy.projectcollection.emc.EmcSyncManager;
 
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.common.Mod;
@@ -19,7 +17,6 @@ import net.neoforged.fml.ModContainer;
 @Mod(ProjectCollection.MODID)
 public class ProjectCollection {
     public static final String MODID = "projectcollection";
-    public static final Logger LOGGER = LogUtils.getLogger();
 
     public ProjectCollection(IEventBus modEventBus, ModContainer modContainer) {
         ModCreativeModeTabs.register(modEventBus);
@@ -28,6 +25,7 @@ public class ProjectCollection {
         ModBlockEntities.register(modEventBus);
         modEventBus.addListener(this::addCreative);
         NeoForge.EVENT_BUS.addListener(EmcSyncEvents::onServerTick);
+        NeoForge.EVENT_BUS.addListener(EmcSyncManager::onServerStopped);
     }
 
     private void addCreative(BuildCreativeModeTabContentsEvent event) {
