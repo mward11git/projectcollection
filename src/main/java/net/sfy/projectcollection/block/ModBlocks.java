@@ -20,212 +20,38 @@ public class ModBlocks {
 
     // Matter Blocks
 
-    public static final DeferredBlock<MatterBlock> ORANGE_MATTER_BLOCK = registerBlock("orange_matter_block",
-            () -> new MatterBlock(
-                    BlockBehaviour.Properties.of()
-                            .strength(2000000f, 6000000f)
-                            .requiresCorrectToolForDrops(),
-                    EnumMatterType.RED_MATTER
-            ));
-    public static final DeferredBlock<MatterBlock> YELLOW_MATTER_BLOCK = registerBlock("yellow_matter_block",
-            () -> new MatterBlock(
-                    BlockBehaviour.Properties.of()
-                            .strength(2000000f, 6000000f)
-                            .requiresCorrectToolForDrops(),
-                    EnumMatterType.RED_MATTER
-            ));
-    public static final DeferredBlock<MatterBlock> LIME_MATTER_BLOCK = registerBlock("lime_matter_block",
-            () -> new MatterBlock(
-                    BlockBehaviour.Properties.of()
-                            .strength(2000000f, 6000000f)
-                            .requiresCorrectToolForDrops(),
-                    EnumMatterType.RED_MATTER
-            ));
-    public static final DeferredBlock<MatterBlock> GREEN_MATTER_BLOCK = registerBlock("green_matter_block",
-            () -> new MatterBlock(
-                    BlockBehaviour.Properties.of()
-                            .strength(2000000f, 6000000f)
-                            .requiresCorrectToolForDrops(),
-                    EnumMatterType.RED_MATTER
-            ));
-    public static final DeferredBlock<MatterBlock> CYAN_MATTER_BLOCK = registerBlock("cyan_matter_block",
-            () -> new MatterBlock(
-                    BlockBehaviour.Properties.of()
-                            .strength(2000000f, 6000000f)
-                            .requiresCorrectToolForDrops(),
-                    EnumMatterType.RED_MATTER
-            ));
-    public static final DeferredBlock<MatterBlock> LIGHT_BLUE_MATTER_BLOCK = registerBlock("light_blue_matter_block",
-            () -> new MatterBlock(
-                    BlockBehaviour.Properties.of()
-                            .strength(2000000f, 6000000f)
-                            .requiresCorrectToolForDrops(),
-                    EnumMatterType.RED_MATTER
-            ));
-    public static final DeferredBlock<MatterBlock> BLUE_MATTER_BLOCK = registerBlock("blue_matter_block",
-            () -> new MatterBlock(
-                    BlockBehaviour.Properties.of()
-                            .strength(2000000f, 6000000f)
-                            .requiresCorrectToolForDrops(),
-                    EnumMatterType.RED_MATTER
-            ));
-    public static final DeferredBlock<MatterBlock> PURPLE_MATTER_BLOCK = registerBlock("purple_matter_block",
-            () -> new MatterBlock(
-                    BlockBehaviour.Properties.of()
-                            .strength(2000000f, 6000000f)
-                            .requiresCorrectToolForDrops(),
-                    EnumMatterType.RED_MATTER
-            ));
-    public static final DeferredBlock<MatterBlock> MAGENTA_MATTER_BLOCK = registerBlock("magenta_matter_block",
-            () -> new MatterBlock(
-                    BlockBehaviour.Properties.of()
-                            .strength(2000000f, 6000000f)
-                            .requiresCorrectToolForDrops(),
-                    EnumMatterType.RED_MATTER
-            ));
-    public static final DeferredBlock<MatterBlock> PINK_MATTER_BLOCK = registerBlock("pink_matter_block",
-            () -> new MatterBlock(
-                    BlockBehaviour.Properties.of()
-                            .strength(2000000f, 6000000f)
-                            .requiresCorrectToolForDrops(),
-                    EnumMatterType.RED_MATTER
-            ));
-    public static final DeferredBlock<MatterBlock> WHITE_MATTER_BLOCK = registerBlock("white_matter_block",
-            () -> new MatterBlock(
-                    BlockBehaviour.Properties.of()
-                            .strength(2000000f, 6000000f)
-                            .requiresCorrectToolForDrops(),
-                    EnumMatterType.RED_MATTER
-            ));
-    public static final DeferredBlock<MatterBlock> GRAY_MATTER_BLOCK = registerBlock("gray_matter_block",
-            () -> new MatterBlock(
-                    BlockBehaviour.Properties.of()
-                            .strength(2000000f, 6000000f)
-                            .requiresCorrectToolForDrops(),
-                    EnumMatterType.RED_MATTER
-            ));
-    public static final DeferredBlock<MatterBlock> CELESTIAL_MATTER_BLOCK = registerBlock("celestial_matter_block",
-            () -> new MatterBlock(
-                    BlockBehaviour.Properties.of()
-                            .strength(2000000f, 6000000f)
-                            .requiresCorrectToolForDrops(),
-                    EnumMatterType.RED_MATTER
-            ));
+    public static final DeferredBlock<MatterBlock> ORANGE_MATTER_BLOCK = registerMatterBlock("orange_matter_block");
+    public static final DeferredBlock<MatterBlock> YELLOW_MATTER_BLOCK = registerMatterBlock("yellow_matter_block");
+    public static final DeferredBlock<MatterBlock> LIME_MATTER_BLOCK = registerMatterBlock("lime_matter_block");
+    public static final DeferredBlock<MatterBlock> GREEN_MATTER_BLOCK = registerMatterBlock("green_matter_block");
+    public static final DeferredBlock<MatterBlock> CYAN_MATTER_BLOCK = registerMatterBlock("cyan_matter_block");
+    public static final DeferredBlock<MatterBlock> LIGHT_BLUE_MATTER_BLOCK = registerMatterBlock("light_blue_matter_block");
+    public static final DeferredBlock<MatterBlock> BLUE_MATTER_BLOCK = registerMatterBlock("blue_matter_block");
+    public static final DeferredBlock<MatterBlock> PURPLE_MATTER_BLOCK = registerMatterBlock("purple_matter_block");
+    public static final DeferredBlock<MatterBlock> MAGENTA_MATTER_BLOCK = registerMatterBlock("magenta_matter_block");
+    public static final DeferredBlock<MatterBlock> PINK_MATTER_BLOCK = registerMatterBlock("pink_matter_block");
+    public static final DeferredBlock<MatterBlock> WHITE_MATTER_BLOCK = registerMatterBlock("white_matter_block");
+    public static final DeferredBlock<MatterBlock> GRAY_MATTER_BLOCK = registerMatterBlock("gray_matter_block");
+    public static final DeferredBlock<MatterBlock> CELESTIAL_MATTER_BLOCK = registerMatterBlock("celestial_matter_block");
 
     // Energy Collectors
 
-    public static final DeferredBlock<EnergyCollectorBlock> ENERGY_COLLECTOR_MK1 = registerBlock("energy_collector_mk1",
-            () -> new EnergyCollectorBlock(
-                    BlockBehaviour.Properties.of()
-                            .strength(5f, 5f)
-                            .requiresCorrectToolForDrops(),
-                    1
-            ));
-    public static final DeferredBlock<EnergyCollectorBlock> ENERGY_COLLECTOR_MK2 = registerBlock("energy_collector_mk2",
-            () -> new EnergyCollectorBlock(
-                    BlockBehaviour.Properties.of()
-                            .strength(5f, 5f)
-                            .requiresCorrectToolForDrops(),
-                    4
-            ));
-    public static final DeferredBlock<EnergyCollectorBlock> ENERGY_COLLECTOR_MK3 = registerBlock("energy_collector_mk3",
-            () -> new EnergyCollectorBlock(
-                    BlockBehaviour.Properties.of()
-                            .strength(5f, 5f)
-                            .requiresCorrectToolForDrops(),
-                    16
-            ));
-    public static final DeferredBlock<EnergyCollectorBlock> ENERGY_COLLECTOR_MK4 = registerBlock("energy_collector_mk4",
-            () -> new EnergyCollectorBlock(
-                    BlockBehaviour.Properties.of()
-                            .strength(5f, 5f)
-                            .requiresCorrectToolForDrops(),
-                    64
-            ));
-    public static final DeferredBlock<EnergyCollectorBlock> ENERGY_COLLECTOR_MK5 = registerBlock("energy_collector_mk5",
-            () -> new EnergyCollectorBlock(
-                    BlockBehaviour.Properties.of()
-                            .strength(5f, 5f)
-                            .requiresCorrectToolForDrops(),
-                    256
-            ));
-    public static final DeferredBlock<EnergyCollectorBlock> ENERGY_COLLECTOR_MK6 = registerBlock("energy_collector_mk6",
-            () -> new EnergyCollectorBlock(
-                    BlockBehaviour.Properties.of()
-                            .strength(5f, 5f)
-                            .requiresCorrectToolForDrops(),
-                    1024
-            ));
-    public static final DeferredBlock<EnergyCollectorBlock> ENERGY_COLLECTOR_MK7 = registerBlock("energy_collector_mk7",
-            () -> new EnergyCollectorBlock(
-                    BlockBehaviour.Properties.of()
-                            .strength(5f, 5f)
-                            .requiresCorrectToolForDrops(),
-                    4096
-            ));
-    public static final DeferredBlock<EnergyCollectorBlock> ENERGY_COLLECTOR_MK8 = registerBlock("energy_collector_mk8",
-            () -> new EnergyCollectorBlock(
-                    BlockBehaviour.Properties.of()
-                            .strength(5f, 5f)
-                            .requiresCorrectToolForDrops(),
-                    16384
-            ));
-    public static final DeferredBlock<EnergyCollectorBlock> ENERGY_COLLECTOR_MK9 = registerBlock("energy_collector_mk9",
-            () -> new EnergyCollectorBlock(
-                    BlockBehaviour.Properties.of()
-                            .strength(5f, 5f)
-                            .requiresCorrectToolForDrops(),
-                    65536
-            ));
-    public static final DeferredBlock<EnergyCollectorBlock> ENERGY_COLLECTOR_MK10 = registerBlock("energy_collector_mk10",
-            () -> new EnergyCollectorBlock(
-                    BlockBehaviour.Properties.of()
-                            .strength(5f, 5f)
-                            .requiresCorrectToolForDrops(),
-                    262144
-            ));
-    public static final DeferredBlock<EnergyCollectorBlock> ENERGY_COLLECTOR_MK11 = registerBlock("energy_collector_mk11",
-            () -> new EnergyCollectorBlock(
-                    BlockBehaviour.Properties.of()
-                            .strength(5f, 5f)
-                            .requiresCorrectToolForDrops(),
-                    1048576
-            ));
-    public static final DeferredBlock<EnergyCollectorBlock> ENERGY_COLLECTOR_MK12 = registerBlock("energy_collector_mk12",
-            () -> new EnergyCollectorBlock(
-                    BlockBehaviour.Properties.of()
-                            .strength(5f, 5f)
-                            .requiresCorrectToolForDrops(),
-                    4194304
-            ));
-    public static final DeferredBlock<EnergyCollectorBlock> ENERGY_COLLECTOR_MK13 = registerBlock("energy_collector_mk13",
-            () -> new EnergyCollectorBlock(
-                    BlockBehaviour.Properties.of()
-                            .strength(5f, 5f)
-                            .requiresCorrectToolForDrops(),
-                    16777216
-            ));
-    public static final DeferredBlock<EnergyCollectorBlock> ENERGY_COLLECTOR_MK14 = registerBlock("energy_collector_mk14",
-            () -> new EnergyCollectorBlock(
-                    BlockBehaviour.Properties.of()
-                            .strength(5f, 5f)
-                            .requiresCorrectToolForDrops(),
-                    67108864
-            ));
-    public static final DeferredBlock<EnergyCollectorBlock> ENERGY_COLLECTOR_MK15 = registerBlock("energy_collector_mk15",
-            () -> new EnergyCollectorBlock(
-                    BlockBehaviour.Properties.of()
-                            .strength(5f, 5f)
-                            .requiresCorrectToolForDrops(),
-                    268435456
-            ));
-    public static final DeferredBlock<EnergyCollectorBlock> ENERGY_COLLECTOR_MK16 = registerBlock("energy_collector_mk16",
-            () -> new EnergyCollectorBlock(
-                    BlockBehaviour.Properties.of()
-                            .strength(5f, 5f)
-                            .requiresCorrectToolForDrops(),
-                    1073741824
-            ));
+    public static final DeferredBlock<EnergyCollectorBlock> ENERGY_COLLECTOR_MK1 = registerEnergyCollectorBlock(1);
+    public static final DeferredBlock<EnergyCollectorBlock> ENERGY_COLLECTOR_MK2 = registerEnergyCollectorBlock(2);
+    public static final DeferredBlock<EnergyCollectorBlock> ENERGY_COLLECTOR_MK3 = registerEnergyCollectorBlock(3);
+    public static final DeferredBlock<EnergyCollectorBlock> ENERGY_COLLECTOR_MK4 = registerEnergyCollectorBlock(4);
+    public static final DeferredBlock<EnergyCollectorBlock> ENERGY_COLLECTOR_MK5 = registerEnergyCollectorBlock(5);
+    public static final DeferredBlock<EnergyCollectorBlock> ENERGY_COLLECTOR_MK6 = registerEnergyCollectorBlock(6);
+    public static final DeferredBlock<EnergyCollectorBlock> ENERGY_COLLECTOR_MK7 = registerEnergyCollectorBlock(7);
+    public static final DeferredBlock<EnergyCollectorBlock> ENERGY_COLLECTOR_MK8 = registerEnergyCollectorBlock(8);
+    public static final DeferredBlock<EnergyCollectorBlock> ENERGY_COLLECTOR_MK9 = registerEnergyCollectorBlock(9);
+    public static final DeferredBlock<EnergyCollectorBlock> ENERGY_COLLECTOR_MK10 = registerEnergyCollectorBlock(10);
+    public static final DeferredBlock<EnergyCollectorBlock> ENERGY_COLLECTOR_MK11 = registerEnergyCollectorBlock(11);
+    public static final DeferredBlock<EnergyCollectorBlock> ENERGY_COLLECTOR_MK12 = registerEnergyCollectorBlock(12);
+    public static final DeferredBlock<EnergyCollectorBlock> ENERGY_COLLECTOR_MK13 = registerEnergyCollectorBlock(13);
+    public static final DeferredBlock<EnergyCollectorBlock> ENERGY_COLLECTOR_MK14 = registerEnergyCollectorBlock(14);
+    public static final DeferredBlock<EnergyCollectorBlock> ENERGY_COLLECTOR_MK15 = registerEnergyCollectorBlock(15);
+    public static final DeferredBlock<EnergyCollectorBlock> ENERGY_COLLECTOR_MK16 = registerEnergyCollectorBlock(16);
 
     public static final List<DeferredBlock<MatterBlock>> MATTER_BLOCKS = List.of(
             ORANGE_MATTER_BLOCK,
@@ -263,6 +89,23 @@ public class ModBlocks {
     );
 
 
+    private static DeferredBlock<MatterBlock> registerMatterBlock(String name) {
+        return registerBlock(name, () -> new MatterBlock(
+                BlockBehaviour.Properties.of()
+                        .strength(2000000f, 6000000f)
+                        .requiresCorrectToolForDrops(),
+                EnumMatterType.RED_MATTER
+        ));
+    }
+
+    private static DeferredBlock<EnergyCollectorBlock> registerEnergyCollectorBlock(int tier) {
+        return registerBlock("energy_collector_mk" + tier, () -> new EnergyCollectorBlock(
+                BlockBehaviour.Properties.of()
+                        .strength(5f, 5f)
+                        .requiresCorrectToolForDrops(),
+                1L << (2 * (tier - 1))
+        ));
+    }
 
     private static <T extends Block> DeferredBlock<T> registerBlock(String name, Supplier<T> block) {
         DeferredBlock<T> toReturn = BLOCKS.register(name, block);
