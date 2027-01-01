@@ -66,7 +66,7 @@ public class ModRecipeProvider extends RecipeProvider implements IConditionBuild
             previousName = name;
         }
 
-        // Energy Collectors
+        // Energy Collectors tiers 1 - 3
         ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, ModBlocks.ENERGY_COLLECTOR_MK1.get())
                 .requires(PEBlocks.COLLECTOR)
                 .unlockedBy("has_pe_collector_mk1", has(PEBlocks.COLLECTOR))
@@ -102,70 +102,18 @@ public class ModRecipeProvider extends RecipeProvider implements IConditionBuild
                 .unlockedBy("has_red_matter", has(PEItems.RED_MATTER))
                 .save(recipeOutput);
 
-        ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, ModBlocks.ENERGY_COLLECTOR_MK4.get())
-                .requires(ModBlocks.ENERGY_COLLECTOR_MK3)
-                .requires(ModItems.ORANGE_MATTER)
-                .unlockedBy("has_orange_matter", has(ModItems.ORANGE_MATTER))
-                .save(recipeOutput);
-        ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, ModBlocks.ENERGY_COLLECTOR_MK5.get())
-                .requires(ModBlocks.ENERGY_COLLECTOR_MK4)
-                .requires(ModItems.YELLOW_MATTER)
-                .unlockedBy("has_yellow_matter", has(ModItems.YELLOW_MATTER))
-                .save(recipeOutput);
-        ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, ModBlocks.ENERGY_COLLECTOR_MK6.get())
-                .requires(ModBlocks.ENERGY_COLLECTOR_MK5)
-                .requires(ModItems.LIME_MATTER)
-                .unlockedBy("has_lime_matter", has(ModItems.LIME_MATTER))
-                .save(recipeOutput);
-        ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, ModBlocks.ENERGY_COLLECTOR_MK7.get())
-                .requires(ModBlocks.ENERGY_COLLECTOR_MK6)
-                .requires(ModItems.GREEN_MATTER)
-                .unlockedBy("has_green_matter", has(ModItems.GREEN_MATTER))
-                .save(recipeOutput);
-        ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, ModBlocks.ENERGY_COLLECTOR_MK8.get())
-                .requires(ModBlocks.ENERGY_COLLECTOR_MK7)
-                .requires(ModItems.CYAN_MATTER)
-                .unlockedBy("has_cyan_matter", has(ModItems.CYAN_MATTER))
-                .save(recipeOutput);
-        ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, ModBlocks.ENERGY_COLLECTOR_MK9.get())
-                .requires(ModBlocks.ENERGY_COLLECTOR_MK8)
-                .requires(ModItems.LIGHT_BLUE_MATTER)
-                .unlockedBy("has_light_blue_matter", has(ModItems.LIGHT_BLUE_MATTER))
-                .save(recipeOutput);
-        ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, ModBlocks.ENERGY_COLLECTOR_MK10.get())
-                .requires(ModBlocks.ENERGY_COLLECTOR_MK9)
-                .requires(ModItems.BLUE_MATTER)
-                .unlockedBy("has_blue_matter", has(ModItems.BLUE_MATTER))
-                .save(recipeOutput);
-        ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, ModBlocks.ENERGY_COLLECTOR_MK11.get())
-                .requires(ModBlocks.ENERGY_COLLECTOR_MK10)
-                .requires(ModItems.PURPLE_MATTER)
-                .unlockedBy("has_purple_matter", has(ModItems.BLUE_MATTER))
-                .save(recipeOutput);
-        ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, ModBlocks.ENERGY_COLLECTOR_MK12.get())
-                .requires(ModBlocks.ENERGY_COLLECTOR_MK11)
-                .requires(ModItems.MAGENTA_MATTER)
-                .unlockedBy("has_magenta_matter", has(ModItems.PURPLE_MATTER))
-                .save(recipeOutput);
-        ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, ModBlocks.ENERGY_COLLECTOR_MK13.get())
-                .requires(ModBlocks.ENERGY_COLLECTOR_MK12)
-                .requires(ModItems.PINK_MATTER)
-                .unlockedBy("has_pink_matter", has(ModItems.PINK_MATTER))
-                .save(recipeOutput);
-        ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, ModBlocks.ENERGY_COLLECTOR_MK14.get())
-                .requires(ModBlocks.ENERGY_COLLECTOR_MK13)
-                .requires(ModItems.WHITE_MATTER)
-                .unlockedBy("has_white_matter", has(ModItems.WHITE_MATTER))
-                .save(recipeOutput);
-        ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, ModBlocks.ENERGY_COLLECTOR_MK15.get())
-                .requires(ModBlocks.ENERGY_COLLECTOR_MK14)
-                .requires(ModItems.GRAY_MATTER)
-                .unlockedBy("has_gray_matter", has(ModItems.GRAY_MATTER))
-                .save(recipeOutput);
-        ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, ModBlocks.ENERGY_COLLECTOR_MK16.get())
-                .requires(ModBlocks.ENERGY_COLLECTOR_MK15)
-                .requires(ModItems.CELESTIAL_MATTER)
-                .unlockedBy("has_celestial_matter", has(ModItems.CELESTIAL_MATTER))
-                .save(recipeOutput);
+        // Energy Collector upgrades tier 4+
+        for (int i = 3; i < ModBlocks.ENERGY_COLLECTORS.size(); i++) {
+            var collector = ModBlocks.ENERGY_COLLECTORS.get(i);
+            var previousCollector = ModBlocks.ENERGY_COLLECTORS.get(i - 1);
+            var matter = ModItems.MATTER_ITEMS.get(i - 3);
+            String matterName = matter.getId().getPath();
+
+            ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, collector.get())
+                    .requires(previousCollector.get())
+                    .requires(matter.get())
+                    .unlockedBy("has_" + matterName, has(matter.get()))
+                    .save(recipeOutput);
+        }
     }
 }
