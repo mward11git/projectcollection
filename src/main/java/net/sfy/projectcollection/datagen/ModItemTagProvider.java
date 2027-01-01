@@ -6,7 +6,7 @@ import net.minecraft.data.tags.ItemTagsProvider;
 import net.minecraft.tags.ItemTags;
 import net.minecraft.world.level.block.Block;
 import net.neoforged.neoforge.common.data.ExistingFileHelper;
-import net.sfy.projectcollection.Item.ModItems;
+import net.sfy.projectcollection.item.ModItems;
 import net.sfy.projectcollection.ProjectCollection;
 import org.jetbrains.annotations.Nullable;
 

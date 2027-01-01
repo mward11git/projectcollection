@@ -1,4 +1,4 @@
-package net.sfy.projectcollection.Item;
+package net.sfy.projectcollection.item;
 
 import net.minecraft.world.item.Item;
 import net.neoforged.bus.api.IEventBus;

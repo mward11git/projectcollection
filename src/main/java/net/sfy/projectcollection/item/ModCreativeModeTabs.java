@@ -1,4 +1,4 @@
-package net.sfy.projectcollection.Item;
+package net.sfy.projectcollection.item;
 
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;

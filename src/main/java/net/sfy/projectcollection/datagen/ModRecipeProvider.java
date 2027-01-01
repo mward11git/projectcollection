@@ -7,7 +7,7 @@ import net.minecraft.data.PackOutput;
 import net.minecraft.data.recipes.*;
 import net.minecraft.world.level.block.Blocks;
 import net.neoforged.neoforge.common.conditions.IConditionBuilder;
-import net.sfy.projectcollection.Item.ModItems;
+import net.sfy.projectcollection.item.ModItems;
 import net.sfy.projectcollection.block.ModBlocks;
 
 import java.util.concurrent.CompletableFuture;
