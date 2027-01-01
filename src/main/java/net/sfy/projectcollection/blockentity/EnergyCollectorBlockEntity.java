@@ -1,32 +1,57 @@
 package net.sfy.projectcollection.blockentity;
 
-import moze_intel.projecte.api.capabilities.IKnowledgeProvider;
-import moze_intel.projecte.api.capabilities.PECapabilities;
+
+import moze_intel.projecte.api.capabilities.block_entity.IEmcStorage;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.server.level.ServerLevel;
-import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.state.BlockState;
 import net.sfy.projectcollection.block.EnergyCollectorBlock;
-import net.sfy.projectcollection.emc.EmcSyncManager;
 
-import java.math.BigInteger;
-import java.util.UUID;
+public class EnergyCollectorBlockEntity extends BlockEntity implements IEmcStorage {
 
-public class EnergyCollectorBlockEntity extends BlockEntity {
-
-    private UUID ownerUUID;
     private int tickCounter = 0;
+    private long storedEmc;
 
     public EnergyCollectorBlockEntity(BlockPos blockPos, BlockState blockState) {
         super(ModBlockEntities.ENERGY_COLLECTOR.get(), blockPos, blockState);
     }
 
-    public void setOwner(UUID ownerUUID) {
-        this.ownerUUID = ownerUUID;
-        setChanged();
+    @Override
+    public long getStoredEmc() {
+        return storedEmc;
+    }
+
+    @Override
+    public long getMaximumEmc() {
+        return getBlockState().getBlock() instanceof EnergyCollectorBlock collector
+                ? collector.getMaxEmc()
+                : 0L;
+    }
+
+    @Override
+    public long extractEmc(long amount, EmcAction action) {
+        long extracted = Math.min(amount, storedEmc);
+        if (extracted <= 0) return 0L;
+        if (action.execute()) {
+            storedEmc -= extracted;
+            setChanged();
+        }
+        return extracted;
+    }
+
+    @Override
+    public long insertEmc(long amount, EmcAction action) {
+        long space = getMaximumEmc() - storedEmc;
+        long accepted = Math.clamp(space, 0L, amount);
+        if (accepted <= 0) return 0L;
+        if (action.execute()) {
+            storedEmc += accepted;
+            setChanged();
+        }
+        return accepted;
     }
 
     public static void tick(
@@ -35,56 +60,26 @@ public class EnergyCollectorBlockEntity extends BlockEntity {
             BlockState blockState,
             EnergyCollectorBlockEntity collectorBlockEntity
     ) {
-        if (collectorBlockEntity.ownerUUID == null) {
-            return;
-        }
-
-        ServerPlayer owner = level.getServer()
-                .getPlayerList()
-                .getPlayer(collectorBlockEntity.ownerUUID);
-
-        if (owner == null) {
-            return;
-        }
         collectorBlockEntity.tickCounter++;
 
         if (collectorBlockEntity.tickCounter >= 20) {
             collectorBlockEntity.tickCounter = 0;
 
-            IKnowledgeProvider knowledge =
-                    owner.getCapability(PECapabilities.KNOWLEDGE_CAPABILITY);
-
-            if (knowledge != null && blockState.getBlock() instanceof EnergyCollectorBlock energyCollectorBlock) {
-                long emcCycle = energyCollectorBlock.getEmcCycle();
-                knowledge.setEmc(
-                        knowledge.getEmc().add(BigInteger.valueOf(emcCycle))
-                );
-                EmcSyncManager.markDirty(owner);
+            if (blockState.getBlock() instanceof EnergyCollectorBlock collector) {
+                collectorBlockEntity.insertEmc(collector.getEmcCycle(), EmcAction.EXECUTE);
             }
         }
     }
 
     @Override
-    protected void saveAdditional(
-            CompoundTag tag,
-            HolderLookup.Provider registries
-    ) {
+    protected void saveAdditional(CompoundTag tag, HolderLookup.Provider registries) {
         super.saveAdditional(tag, registries);
-
-        if (ownerUUID != null) {
-            tag.putUUID("ownerUUID", ownerUUID);
-        }
+        tag.putLong("storedEmc", storedEmc);
     }
 
     @Override
-    protected void loadAdditional(
-            CompoundTag tag,
-            HolderLookup.Provider registries
-    ) {
+    protected void loadAdditional(CompoundTag tag, HolderLookup.Provider registries) {
         super.loadAdditional(tag, registries);
-
-        ownerUUID = tag.hasUUID("ownerUUID")
-                ? tag.getUUID("ownerUUID")
-                : null;
+        storedEmc = tag.getLong("storedEmc");
     }
 }
