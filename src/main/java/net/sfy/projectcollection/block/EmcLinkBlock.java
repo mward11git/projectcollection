@@ -20,7 +20,7 @@ import org.jetbrains.annotations.Nullable;
 public class EmcLinkBlock extends BaseEntityBlock {
 
     public long getMaxEmc() {
-        return 1000000L;
+        return 2^32L;
     }
 
     public static final MapCodec<EmcLinkBlock> CODEC = simpleCodec(EmcLinkBlock::new);
