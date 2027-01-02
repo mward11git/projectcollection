@@ -1,14 +1,20 @@
 package net.sfy.projectcollection.blockentity;
 
+import moze_intel.projecte.api.capabilities.IKnowledgeProvider;
+import moze_intel.projecte.api.capabilities.PECapabilities;
 import moze_intel.projecte.api.capabilities.block_entity.IEmcStorage;
 import net.minecraft.core.BlockPos;
+import net.minecraft.core.Direction;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.server.level.ServerLevel;
+import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.state.BlockState;
 import net.sfy.projectcollection.block.EmcLinkBlock;
+import net.sfy.projectcollection.emc.EmcSyncManager;
 import java.util.UUID;
+import java.math.BigInteger;
 
 public class EmcLinkBlockEntity extends BlockEntity implements IEmcStorage {
 
@@ -65,7 +71,66 @@ public class EmcLinkBlockEntity extends BlockEntity implements IEmcStorage {
             BlockPos blockPos,
             BlockState blockState,
             EmcLinkBlockEntity emcLinkBlockEntity
-    ) {}
+    ) {
+        if (emcLinkBlockEntity.ownerUUID == null) {
+            return;
+        }
+
+        ServerPlayer owner = level.getServer()
+                .getPlayerList()
+                .getPlayer(emcLinkBlockEntity.ownerUUID);
+
+        if (owner == null) {
+            return;
+        }
+
+        emcLinkBlockEntity.tickCounter++;
+        if (emcLinkBlockEntity.tickCounter < 20) {
+            return;
+        }
+        emcLinkBlockEntity.tickCounter = 0;
+
+        // Pull EMC from adjacent storages
+        for (Direction direction : Direction.values()) {
+            BlockPos neighborPos = blockPos.relative(direction);
+            IEmcStorage neighbor = level.getCapability(
+                    PECapabilities.EMC_STORAGE_CAPABILITY,
+                    neighborPos,
+                    direction.getOpposite()
+            );
+
+            if (neighbor == null || neighbor instanceof EmcLinkBlockEntity) {
+                continue;
+            }
+
+            long space = emcLinkBlockEntity.getNeededEmc();
+            if (space <= 0) {
+                break;
+            }
+
+            long moved = neighbor.extractEmc(space, IEmcStorage.EmcAction.EXECUTE);
+            if (moved > 0) {
+                emcLinkBlockEntity.insertEmc(moved, IEmcStorage.EmcAction.EXECUTE);
+            }
+        }
+
+        // Export buffer into owner's knowledge.
+        long stored = emcLinkBlockEntity.getStoredEmc();
+        if (stored <= 0) {
+            return;
+        }
+
+        IKnowledgeProvider knowledge = owner.getCapability(PECapabilities.KNOWLEDGE_CAPABILITY);
+        if (knowledge == null) {
+            return;
+        }
+
+        long extracted = emcLinkBlockEntity.extractEmc(stored, IEmcStorage.EmcAction.EXECUTE);
+        if (extracted > 0) {
+            knowledge.setEmc(knowledge.getEmc().add(BigInteger.valueOf(extracted)));
+            EmcSyncManager.markDirty(owner);
+        }
+    }
 
     @Override
     protected void saveAdditional(CompoundTag tag, HolderLookup.Provider registries) {
