@@ -46,5 +46,7 @@
   "block.projectcollection.energy_collector_mk15": "Energy Collector MK15",
   "block.projectcollection.energy_collector_mk16": "Energy Collector MK16",
 
+  "block.projectcollection.antimatter_relay_mk1": "Antimatter Relay MK1",
+
   "block.projectcollection.energy_emc_link": "Energy EMC Link"
 }

@@ -11,6 +11,7 @@ import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.state.BlockState;
+import net.sfy.projectcollection.block.AntimatterRelayBlock;
 import net.sfy.projectcollection.block.EmcLinkBlock;
 import net.sfy.projectcollection.emc.EmcSyncManager;
 import java.util.UUID;
@@ -99,7 +100,9 @@ public class EmcLinkBlockEntity extends BlockEntity implements IEmcStorage {
                     direction.getOpposite()
             );
 
-            if (neighbor == null || neighbor instanceof EmcLinkBlockEntity) {
+            if (neighbor == null
+                    || neighbor instanceof EmcLinkBlockEntity
+                    || neighbor instanceof AntimatterRelayBlock) {
                 continue;
             }
 

@@ -40,6 +40,14 @@ public class ModBlockEntities {
             ).build(null)
     );
 
+    public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<AntimatterRelayBlockEntity>>
+            ANTIMATTER_RELAY = BLOCK_ENTITY_TYPES.register("antimatter_relay",
+            () -> BlockEntityType.Builder.of(
+                    AntimatterRelayBlockEntity::new,
+                    ModBlocks.ANTIMATTER_RELAY_MK1.get()
+            ).build(null)
+    );
+
     public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<EmcLinkBlockEntity>>
     EMC_LINK = BLOCK_ENTITY_TYPES.register("emc_link",
             () -> BlockEntityType.Builder.of(

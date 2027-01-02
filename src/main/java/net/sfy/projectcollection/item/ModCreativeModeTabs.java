@@ -28,6 +28,9 @@ public class ModCreativeModeTabs {
                         for (var collector : ModBlocks.ENERGY_COLLECTORS) {
                             output.accept(collector.get());
                         }
+                        for (var amRelay : ModBlocks.ANTIMATTER_RELAYS) {
+                            output.accept(amRelay.get());
+                        }
                         for (var emcLink : ModBlocks.EMC_LINKS) {
                             output.accept(emcLink.get());
                         }

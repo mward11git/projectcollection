@@ -19,8 +19,5 @@ public class ModItemTagProvider extends ItemTagsProvider {
     }
 
     @Override
-    protected void addTags(HolderLookup.Provider provider) {
-        tag(ItemTags.PARROT_POISONOUS_FOOD)
-                .add(ModItems.ORANGE_MATTER.get());
-    }
+    protected void addTags(HolderLookup.Provider provider) {}
 }

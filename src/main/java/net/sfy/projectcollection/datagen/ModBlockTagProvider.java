@@ -8,10 +8,7 @@ import net.minecraft.world.level.block.Block;
 import net.neoforged.neoforge.common.data.BlockTagsProvider;
 import net.neoforged.neoforge.common.data.ExistingFileHelper;
 import net.sfy.projectcollection.ProjectCollection;
-import net.sfy.projectcollection.block.EmcLinkBlock;
-import net.sfy.projectcollection.block.EnergyCollectorBlock;
-import net.sfy.projectcollection.block.MatterBlock;
-import net.sfy.projectcollection.block.ModBlocks;
+import net.sfy.projectcollection.block.*;
 import org.jetbrains.annotations.Nullable;
 
 import java.util.concurrent.CompletableFuture;
@@ -30,15 +27,26 @@ public class ModBlockTagProvider extends BlockTagsProvider {
         for (var holder : ModBlocks.BLOCKS.getEntries()) {
             Block block = holder.value();
 
-            if (block instanceof EnergyCollectorBlock) {
-                pickaxe.add(block);
-                ironTool.add(block);
-            } else if (block instanceof MatterBlock) {
-                pickaxe.add(block);
-                redMatterTool.add(block);
-            } else if (block instanceof EmcLinkBlock) {
-                pickaxe.add(block);
-                ironTool.add(block);
+            switch (block) {
+                case EnergyCollectorBlock energyCollectorBlock -> {
+                    pickaxe.add(block);
+                    ironTool.add(block);
+                }
+                case AntimatterRelayBlock antimatterRelayBlock -> {
+                    pickaxe.add(block);
+                    ironTool.add(block);
+                }
+                case MatterBlock matterBlock -> {
+                    pickaxe.add(block);
+                    redMatterTool.add(block);
+                }
+                case EmcLinkBlock emcLinkBlock -> {
+                    pickaxe.add(block);
+                    ironTool.add(block);
+                }
+                default -> {
+                    pickaxe.add(block);
+                }
             }
         }
     }

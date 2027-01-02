@@ -46,6 +46,8 @@
   "block.projectcollection.energy_collector_mk15": "エナジーコレクターMK15",
   "block.projectcollection.energy_collector_mk16": "エナジーコレクターMK16",
 
+  "block.projectcollection.antimatter_relay_mk1": "反物質中継域MK1",
+
   "block.projectcollection.energy_emc_link": "エナジーEMCリンク",
 
   "emc.projecte.tooltip":"EMC: %1$s"

@@ -53,6 +53,9 @@ public class ModBlocks {
     public static final DeferredBlock<EnergyCollectorBlock> ENERGY_COLLECTOR_MK15 = registerEnergyCollectorBlock(15);
     public static final DeferredBlock<EnergyCollectorBlock> ENERGY_COLLECTOR_MK16 = registerEnergyCollectorBlock(16);
 
+    // Antimatter Relays
+    public static final DeferredBlock<AntimatterRelayBlock> ANTIMATTER_RELAY_MK1 = registerAntimatterRelayBlock(1);
+
     // EMC Links
 
     public static final DeferredBlock<EmcLinkBlock> ENERGY_EMC_LINK = registerBlock("energy_emc_link",
@@ -97,6 +100,10 @@ public class ModBlocks {
             ENERGY_COLLECTOR_MK16
     );
 
+    public static final List<DeferredBlock<AntimatterRelayBlock>> ANTIMATTER_RELAYS = List.of(
+            ANTIMATTER_RELAY_MK1
+    );
+
     public static final List<DeferredBlock<EmcLinkBlock>> EMC_LINKS = List.of(
             ENERGY_EMC_LINK
     );
@@ -113,6 +120,15 @@ public class ModBlocks {
 
     private static DeferredBlock<EnergyCollectorBlock> registerEnergyCollectorBlock(int tier) {
         return registerBlock("energy_collector_mk" + tier, () -> new EnergyCollectorBlock(
+                BlockBehaviour.Properties.of()
+                        .strength(5f, 5f)
+                        .requiresCorrectToolForDrops(),
+                1L << (2 * (tier - 1))
+        ));
+    }
+
+    private static DeferredBlock<AntimatterRelayBlock> registerAntimatterRelayBlock(int tier) {
+        return registerBlock("antimatter_relay_mk" + tier, () -> new AntimatterRelayBlock(
                 BlockBehaviour.Properties.of()
                         .strength(5f, 5f)
                         .requiresCorrectToolForDrops(),
