@@ -10,7 +10,7 @@ Currently Done:
   - MK1 thru 16
   - Server TPS friendly, updates every second
 - Antimatter Relays
-  - MK1
+  - MK1 thru 16
 - EMC Links
   - Energy
 
@@ -19,8 +19,6 @@ Todo:
   - Personal
   - Refined
   - Compressed Refined
-- Antimatter Relays
-  - MK2 thru 16
 - Power Flowers
   - MK1 thru 16
 - Stone Transmutation Table
@@ -35,7 +33,8 @@ Todo:
 - Compressed Energy Collector
   - MK1 thru 16
 
-
+Known Issues:
+- Energy Collectors only output to one AM Relay at a time. When one relay fills up, the collector moves to the next.
 
 # Requires ProjectE 1.21.1-PE1.0.1 or Newer
 [CurseForge](https://www.curseforge.com/minecraft/mc-mods/projecte)

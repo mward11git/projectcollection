@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "projecte:relay_mk1"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "projectcollection:antimatter_relay_mk1"
+  }
+}

@@ -55,6 +55,21 @@ public class ModBlocks {
 
     // Antimatter Relays
     public static final DeferredBlock<AntimatterRelayBlock> ANTIMATTER_RELAY_MK1 = registerAntimatterRelayBlock(1);
+    public static final DeferredBlock<AntimatterRelayBlock> ANTIMATTER_RELAY_MK2= registerAntimatterRelayBlock(2);
+    public static final DeferredBlock<AntimatterRelayBlock> ANTIMATTER_RELAY_MK3 = registerAntimatterRelayBlock(3);
+    public static final DeferredBlock<AntimatterRelayBlock> ANTIMATTER_RELAY_MK4 = registerAntimatterRelayBlock(4);
+    public static final DeferredBlock<AntimatterRelayBlock> ANTIMATTER_RELAY_MK5 = registerAntimatterRelayBlock(5);
+    public static final DeferredBlock<AntimatterRelayBlock> ANTIMATTER_RELAY_MK6 = registerAntimatterRelayBlock(6);
+    public static final DeferredBlock<AntimatterRelayBlock> ANTIMATTER_RELAY_MK7 = registerAntimatterRelayBlock(7);
+    public static final DeferredBlock<AntimatterRelayBlock> ANTIMATTER_RELAY_MK8 = registerAntimatterRelayBlock(8);
+    public static final DeferredBlock<AntimatterRelayBlock> ANTIMATTER_RELAY_MK9 = registerAntimatterRelayBlock(9);
+    public static final DeferredBlock<AntimatterRelayBlock> ANTIMATTER_RELAY_MK10 = registerAntimatterRelayBlock(10);
+    public static final DeferredBlock<AntimatterRelayBlock> ANTIMATTER_RELAY_MK11 = registerAntimatterRelayBlock(11);
+    public static final DeferredBlock<AntimatterRelayBlock> ANTIMATTER_RELAY_MK12 = registerAntimatterRelayBlock(12);
+    public static final DeferredBlock<AntimatterRelayBlock> ANTIMATTER_RELAY_MK13 = registerAntimatterRelayBlock(13);
+    public static final DeferredBlock<AntimatterRelayBlock> ANTIMATTER_RELAY_MK14 = registerAntimatterRelayBlock(14);
+    public static final DeferredBlock<AntimatterRelayBlock> ANTIMATTER_RELAY_MK15 = registerAntimatterRelayBlock(15);
+    public static final DeferredBlock<AntimatterRelayBlock> ANTIMATTER_RELAY_MK16 = registerAntimatterRelayBlock(16);
 
     // EMC Links
 
@@ -101,7 +116,22 @@ public class ModBlocks {
     );
 
     public static final List<DeferredBlock<AntimatterRelayBlock>> ANTIMATTER_RELAYS = List.of(
-            ANTIMATTER_RELAY_MK1
+            ANTIMATTER_RELAY_MK1,
+            ANTIMATTER_RELAY_MK2,
+            ANTIMATTER_RELAY_MK3,
+            ANTIMATTER_RELAY_MK4,
+            ANTIMATTER_RELAY_MK5,
+            ANTIMATTER_RELAY_MK6,
+            ANTIMATTER_RELAY_MK7,
+            ANTIMATTER_RELAY_MK8,
+            ANTIMATTER_RELAY_MK9,
+            ANTIMATTER_RELAY_MK10,
+            ANTIMATTER_RELAY_MK11,
+            ANTIMATTER_RELAY_MK12,
+            ANTIMATTER_RELAY_MK13,
+            ANTIMATTER_RELAY_MK14,
+            ANTIMATTER_RELAY_MK15,
+            ANTIMATTER_RELAY_MK16
     );
 
     public static final List<DeferredBlock<EmcLinkBlock>> EMC_LINKS = List.of(

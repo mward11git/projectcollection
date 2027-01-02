@@ -5,8 +5,12 @@ import moze_intel.projecte.gameObjs.registries.PEItems;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
 import net.minecraft.data.recipes.*;
+import net.minecraft.tags.BlockTags;
+import net.minecraft.world.item.crafting.Ingredient;
 import net.minecraft.world.level.block.Blocks;
+import net.neoforged.neoforge.common.Tags;
 import net.neoforged.neoforge.common.conditions.IConditionBuilder;
+import net.neoforged.neoforge.common.data.internal.NeoForgeBlockTagsProvider;
 import net.sfy.projectcollection.block.ModBlocks;
 import net.sfy.projectcollection.item.ModItems;
 
@@ -115,5 +119,67 @@ public class ModRecipeProvider extends RecipeProvider implements IConditionBuild
                     .unlockedBy("has_" + matterName, has(matter.get()))
                     .save(recipeOutput);
         }
+
+        // Antimatter Relays tier 1-3
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, ModBlocks.ANTIMATTER_RELAY_MK1.get())
+                .requires(PEBlocks.RELAY)
+                .unlockedBy("has_pe_relay_mk1", has(PEBlocks.RELAY))
+                .save(recipeOutput, "projectcollection:animatter_relay_mk1_from_pe");
+        ShapedRecipeBuilder.shaped(RecipeCategory.MISC, ModBlocks.ANTIMATTER_RELAY_MK1.get())
+                .define('O', Blocks.OBSIDIAN)
+                .define('S', Blocks.GLASS)
+                .define('A', PEBlocks.AETERNALIS_FUEL)
+                .pattern("OSO")
+                .pattern("OAO")
+                .pattern("OOO")
+                .unlockedBy("has_aeternalis_fuel", has(PEItems.AETERNALIS_FUEL))
+                .save(recipeOutput);
+
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, ModBlocks.ANTIMATTER_RELAY_MK2.get())
+                .requires(PEBlocks.RELAY_MK2)
+                .unlockedBy("has_pe_relay_mk2", has(PEBlocks.RELAY_MK2))
+                .save(recipeOutput, "projectcollection:antimatter_relay_mk2_from_pe");
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, ModBlocks.ANTIMATTER_RELAY_MK2.get())
+                .requires(ModBlocks.ANTIMATTER_RELAY_MK1)
+                .requires(PEItems.DARK_MATTER)
+                .unlockedBy("has_dark_matter", has(PEItems.DARK_MATTER))
+                .save(recipeOutput);
+
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, ModBlocks.ANTIMATTER_RELAY_MK3.get())
+                .requires(PEBlocks.RELAY_MK3)
+                .unlockedBy("has_pe_relay_mk3", has(PEBlocks.RELAY_MK3))
+                .save(recipeOutput, "projectcollection:antimatter_relay_mk3_from_pe");
+        ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, ModBlocks.ANTIMATTER_RELAY_MK3.get())
+                .requires(ModBlocks.ANTIMATTER_RELAY_MK2)
+                .requires(PEItems.RED_MATTER)
+                .unlockedBy("has_red_matter", has(PEItems.RED_MATTER))
+                .save(recipeOutput);
+
+        // Antimatter relay upgrades tier 4+
+        for (int i = 3; i < ModBlocks.ANTIMATTER_RELAYS.size(); i++) {
+            var relay = ModBlocks.ANTIMATTER_RELAYS.get(i);
+            var previousRelay = ModBlocks.ANTIMATTER_RELAYS.get(i - 1);
+            var matter = ModItems.MATTER_ITEMS.get(i - 3);
+            String matterName = matter.getId().getPath();
+
+            ShapelessRecipeBuilder.shapeless(RecipeCategory.MISC, relay.get())
+                    .requires(previousRelay.get())
+                    .requires(matter.get())
+                    .unlockedBy("has_" + matterName, has(matter.get()))
+                    .save(recipeOutput);
+        }
+
+        // EMC Links
+        ShapedRecipeBuilder.shaped(RecipeCategory.MISC, ModBlocks.ENERGY_EMC_LINK.get())
+                .define('1', PEItems.LOW_COVALENCE_DUST)
+                .define('2', PEItems.MEDIUM_COVALENCE_DUST)
+                .define('3', PEItems.HIGH_COVALENCE_DUST)
+                .define('M', PEItems.RED_MATTER)
+                .define('S', Ingredient.of(Tags.Items.STONES))
+                .pattern("123")
+                .pattern("SMS")
+                .pattern("123")
+                .unlockedBy("has_red_matter", has(PEItems.RED_MATTER))
+                .save(recipeOutput);
     }
 }

@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "1": {
+      "item": "projecte:low_covalence_dust"
+    },
+    "2": {
+      "item": "projecte:medium_covalence_dust"
+    },
+    "3": {
+      "item": "projecte:high_covalence_dust"
+    },
+    "M": {
+      "item": "projecte:red_matter"
+    },
+    "S": {
+      "tag": "c:stones"
+    }
+  },
+  "pattern": [
+    "123",
+    "SMS",
+    "123"
+  ],
+  "result": {
+    "count": 1,
+    "id": "projectcollection:energy_emc_link"
+  }
+}

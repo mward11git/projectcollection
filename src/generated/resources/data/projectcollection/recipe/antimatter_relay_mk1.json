@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "projecte:aeternalis_fuel_block"
+    },
+    "O": {
+      "item": "minecraft:obsidian"
+    },
+    "S": {
+      "item": "minecraft:glass"
+    }
+  },
+  "pattern": [
+    "OSO",
+    "OAO",
+    "OOO"
+  ],
+  "result": {
+    "count": 1,
+    "id": "projectcollection:antimatter_relay_mk1"
+  }
+}
