@@ -25,15 +25,24 @@ public class ProjectCollection {
         ModBlocks.register(modEventBus);
         ModBlockEntities.register(modEventBus);
         modEventBus.addListener(this::addCreative);
-        modEventBus.addListener(ProjectCollection::registerCapabilities);
+        modEventBus.addListener(ProjectCollection::registerCollectorCapabilities);
+        modEventBus.addListener(ProjectCollection::registerLinkCapabilities);
         NeoForge.EVENT_BUS.addListener(EmcSyncEvents::onServerTick);
         NeoForge.EVENT_BUS.addListener(EmcSyncManager::onServerStopped);
     }
 
-    private static void registerCapabilities(RegisterCapabilitiesEvent event) {
+    private static void registerCollectorCapabilities(RegisterCapabilitiesEvent event) {
         event.registerBlockEntity(
                 PECapabilities.EMC_STORAGE_CAPABILITY,
                 ModBlockEntities.ENERGY_COLLECTOR.get(),
+                (blockEntity, side) -> blockEntity
+        );
+    }
+
+    private static void registerLinkCapabilities(RegisterCapabilitiesEvent event) {
+        event.registerBlockEntity(
+                PECapabilities.EMC_STORAGE_CAPABILITY,
+                ModBlockEntities.EMC_LINK.get(),
                 (blockEntity, side) -> blockEntity
         );
     }

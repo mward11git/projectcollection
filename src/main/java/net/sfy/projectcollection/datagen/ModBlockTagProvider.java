@@ -8,6 +8,7 @@ import net.minecraft.world.level.block.Block;
 import net.neoforged.neoforge.common.data.BlockTagsProvider;
 import net.neoforged.neoforge.common.data.ExistingFileHelper;
 import net.sfy.projectcollection.ProjectCollection;
+import net.sfy.projectcollection.block.EmcLinkBlock;
 import net.sfy.projectcollection.block.EnergyCollectorBlock;
 import net.sfy.projectcollection.block.MatterBlock;
 import net.sfy.projectcollection.block.ModBlocks;
@@ -35,6 +36,9 @@ public class ModBlockTagProvider extends BlockTagsProvider {
             } else if (block instanceof MatterBlock) {
                 pickaxe.add(block);
                 redMatterTool.add(block);
+            } else if (block instanceof EmcLinkBlock) {
+                pickaxe.add(block);
+                ironTool.add(block);
             }
         }
     }

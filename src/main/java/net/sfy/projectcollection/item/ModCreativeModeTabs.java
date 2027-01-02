@@ -28,6 +28,9 @@ public class ModCreativeModeTabs {
                         for (var collector : ModBlocks.ENERGY_COLLECTORS) {
                             output.accept(collector.get());
                         }
+                        for (var emcLink : ModBlocks.EMC_LINKS) {
+                            output.accept(emcLink.get());
+                        }
                     })
                     .build());
 

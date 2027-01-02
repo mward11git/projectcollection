@@ -44,5 +44,7 @@
   "block.projectcollection.energy_collector_mk13": "Energy Collector MK13",
   "block.projectcollection.energy_collector_mk14": "Energy Collector MK14",
   "block.projectcollection.energy_collector_mk15": "Energy Collector MK15",
-  "block.projectcollection.energy_collector_mk16": "Energy Collector MK16"
+  "block.projectcollection.energy_collector_mk16": "Energy Collector MK16",
+
+  "block.projectcollection.energy_emc_link": "Energy EMC Link"
 }

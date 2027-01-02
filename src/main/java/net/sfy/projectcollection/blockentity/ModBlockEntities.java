@@ -40,6 +40,14 @@ public class ModBlockEntities {
             ).build(null)
     );
 
+    public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<EmcLinkBlockEntity>>
+    EMC_LINK = BLOCK_ENTITY_TYPES.register("emc_link",
+            () -> BlockEntityType.Builder.of(
+                    EmcLinkBlockEntity::new,
+                    ModBlocks.ENERGY_EMC_LINK.get()
+            ).build(null)
+    );
+
     public static void register(IEventBus eventBus) {
         BLOCK_ENTITY_TYPES.register(eventBus);
     }

@@ -53,6 +53,15 @@ public class ModBlocks {
     public static final DeferredBlock<EnergyCollectorBlock> ENERGY_COLLECTOR_MK15 = registerEnergyCollectorBlock(15);
     public static final DeferredBlock<EnergyCollectorBlock> ENERGY_COLLECTOR_MK16 = registerEnergyCollectorBlock(16);
 
+    // EMC Links
+
+    public static final DeferredBlock<EmcLinkBlock> ENERGY_EMC_LINK = registerBlock("energy_emc_link",
+            () -> new EmcLinkBlock(
+                    BlockBehaviour.Properties.of()
+                            .strength(20f,60f)
+                            .requiresCorrectToolForDrops()
+            ));
+
     public static final List<DeferredBlock<MatterBlock>> MATTER_BLOCKS = List.of(
             ORANGE_MATTER_BLOCK,
             YELLOW_MATTER_BLOCK,
@@ -86,6 +95,10 @@ public class ModBlocks {
             ENERGY_COLLECTOR_MK14,
             ENERGY_COLLECTOR_MK15,
             ENERGY_COLLECTOR_MK16
+    );
+
+    public static final List<DeferredBlock<EmcLinkBlock>> EMC_LINKS = List.of(
+            ENERGY_EMC_LINK
     );
 
 

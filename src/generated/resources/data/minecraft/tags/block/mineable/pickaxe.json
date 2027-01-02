@@ -28,6 +28,7 @@
     "projectcollection:energy_collector_mk13",
     "projectcollection:energy_collector_mk14",
     "projectcollection:energy_collector_mk15",
-    "projectcollection:energy_collector_mk16"
+    "projectcollection:energy_collector_mk16",
+    "projectcollection:energy_emc_link"
   ]
 }
