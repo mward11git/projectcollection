@@ -9,15 +9,18 @@ Currently Done:
 - Energy Collectors
   - MK1 thru 16
   - Server TPS friendly, updates every second
+- Antimatter Relays
+  - MK1
+- EMC Links
+  - Energy
 
 Todo:
 - EMC Links
-  - Energy
   - Personal
   - Refined
   - Compressed Refined
 - Antimatter Relays
-  - MK1 thru 16
+  - MK2 thru 16
 - Power Flowers
   - MK1 thru 16
 - Stone Transmutation Table
