@@ -1,8 +1,10 @@
 package net.sfy.projectcollection.blockentity;
 
 
+import moze_intel.projecte.api.capabilities.PECapabilities;
 import moze_intel.projecte.api.capabilities.block_entity.IEmcStorage;
 import net.minecraft.core.BlockPos;
+import net.minecraft.core.Direction;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.server.level.ServerLevel;
@@ -54,6 +56,56 @@ public class EnergyCollectorBlockEntity extends BlockEntity implements IEmcStora
         return accepted;
     }
 
+
+    private static IEmcStorage getNeighborStorage(ServerLevel level, BlockPos blockPos, Direction direction) {
+        return level.getCapability(
+                PECapabilities.EMC_STORAGE_CAPABILITY,
+                blockPos.relative(direction),
+                direction.getOpposite()
+        );
+    }
+
+    private void transferToNeighbors(ServerLevel level, BlockPos blockPos) {
+        if (storedEmc <= 0) {
+            return;
+        }
+
+        // Dump into non-collector storages first
+        for (Direction direction : Direction.values()) {
+            if (storedEmc <= 0) return;
+            IEmcStorage neighbor = getNeighborStorage(level, blockPos, direction);
+            if (neighbor == null || neighbor instanceof EnergyCollectorBlockEntity) continue;
+
+            long accepted = neighbor.insertEmc(storedEmc, IEmcStorage.EmcAction.SIMULATE);
+            if (accepted <= 0) continue;
+
+            long moved = extractEmc(accepted, IEmcStorage.EmcAction.EXECUTE);
+            if (moved > 0) {
+                neighbor.insertEmc(moved, IEmcStorage.EmcAction.EXECUTE);
+            }
+        }
+
+        // Diffuse toward adjacent collectors: move half the difference so values equalize instead of bounce.
+        for (Direction direction : Direction.values()) {
+            if (storedEmc <= 0) return;
+            IEmcStorage neighbor = getNeighborStorage(level, blockPos, direction);
+            if (!(neighbor instanceof EnergyCollectorBlockEntity other)) continue;
+
+            long diff = storedEmc - other.getStoredEmc();
+            if (diff <= 1) continue;
+
+            long amount = diff / 2;
+            long accepted = neighbor.insertEmc(amount, IEmcStorage.EmcAction.SIMULATE);
+            if (accepted <= 0) continue;
+
+            long moved = extractEmc(accepted, IEmcStorage.EmcAction.EXECUTE);
+            if (moved > 0) {
+                neighbor.insertEmc(moved, IEmcStorage.EmcAction.EXECUTE);
+            }
+        }
+    }
+
+
     public static void tick(
             ServerLevel level,
             BlockPos blockPos,
@@ -65,6 +117,7 @@ public class EnergyCollectorBlockEntity extends BlockEntity implements IEmcStora
         if (collectorBlockEntity.tickCounter >= 20) {
             collectorBlockEntity.tickCounter = 0;
 
+            collectorBlockEntity.transferToNeighbors(level, blockPos);
             if (blockState.getBlock() instanceof EnergyCollectorBlock collector) {
                 collectorBlockEntity.insertEmc(collector.getEmcCycle(), EmcAction.EXECUTE);
             }
