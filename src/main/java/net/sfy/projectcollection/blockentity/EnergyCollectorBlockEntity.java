@@ -127,6 +127,7 @@ public class EnergyCollectorBlockEntity extends BlockEntity implements IEmcStora
         if (collectorBlockEntity.tickCounter >= 20) {
             collectorBlockEntity.tickCounter = 0;
 
+            // TODO: split output across multiple adjacent containers
             collectorBlockEntity.transferToNeighbors(level, blockPos);
             if (blockState.getBlock() instanceof EnergyCollectorBlock collector) {
                 long generated = collector.getEmcCycle() + getRelayBonus(level, blockPos);
