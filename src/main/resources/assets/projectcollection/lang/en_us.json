@@ -47,6 +47,21 @@
   "block.projectcollection.energy_collector_mk16": "Energy Collector MK16",
 
   "block.projectcollection.antimatter_relay_mk1": "Antimatter Relay MK1",
+  "block.projectcollection.antimatter_relay_mk2": "Antimatter Relay MK2",
+  "block.projectcollection.antimatter_relay_mk3": "Antimatter Relay MK3",
+  "block.projectcollection.antimatter_relay_mk4": "Antimatter Relay MK4",
+  "block.projectcollection.antimatter_relay_mk5": "Antimatter Relay MK5",
+  "block.projectcollection.antimatter_relay_mk6": "Antimatter Relay MK6",
+  "block.projectcollection.antimatter_relay_mk7": "Antimatter Relay MK7",
+  "block.projectcollection.antimatter_relay_mk8": "Antimatter Relay MK8",
+  "block.projectcollection.antimatter_relay_mk9": "Antimatter Relay MK9",
+  "block.projectcollection.antimatter_relay_mk10": "Antimatter Relay MK10",
+  "block.projectcollection.antimatter_relay_mk11": "Antimatter Relay MK11",
+  "block.projectcollection.antimatter_relay_mk12": "Antimatter Relay MK12",
+  "block.projectcollection.antimatter_relay_mk13": "Antimatter Relay MK13",
+  "block.projectcollection.antimatter_relay_mk14": "Antimatter Relay MK14",
+  "block.projectcollection.antimatter_relay_mk15": "Antimatter Relay MK15",
+  "block.projectcollection.antimatter_relay_mk16": "Antimatter Relay MK16",
 
   "block.projectcollection.energy_emc_link": "Energy EMC Link"
 }
