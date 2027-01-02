@@ -10,6 +10,7 @@ import net.minecraft.nbt.CompoundTag;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.state.BlockState;
+import net.sfy.projectcollection.block.AntimatterRelayBlock;
 import net.sfy.projectcollection.block.EnergyCollectorBlock;
 
 public class EnergyCollectorBlockEntity extends BlockEntity implements IEmcStorage {
@@ -105,6 +106,15 @@ public class EnergyCollectorBlockEntity extends BlockEntity implements IEmcStora
         }
     }
 
+    private static long getRelayBonus(ServerLevel level, BlockPos pos) {
+        long bonus = 0;
+        for (Direction direction : Direction.values()) {
+            if (level.getBlockState(pos.relative(direction)).getBlock() instanceof AntimatterRelayBlock relay) {
+                bonus += relay.getEmcBonus();
+            }
+        }
+        return bonus;
+    }
 
     public static void tick(
             ServerLevel level,
@@ -119,7 +129,8 @@ public class EnergyCollectorBlockEntity extends BlockEntity implements IEmcStora
 
             collectorBlockEntity.transferToNeighbors(level, blockPos);
             if (blockState.getBlock() instanceof EnergyCollectorBlock collector) {
-                collectorBlockEntity.insertEmc(collector.getEmcCycle(), EmcAction.EXECUTE);
+                long generated = collector.getEmcCycle() + getRelayBonus(level, blockPos);
+                collectorBlockEntity.insertEmc(generated, IEmcStorage.EmcAction.EXECUTE);
             }
         }
     }
